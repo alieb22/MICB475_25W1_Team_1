@@ -1,0 +1,2755 @@
+,pathway,description
+1,12DICHLORETHDEG-PWY,"1,2-dichloroethane degradation"
+2,14DICHLORBENZDEG-PWY,"1,4-dichlorobenzene degradation"
+3,1CMET2-PWY,N10-formyl-tetrahydrofolate biosynthesis
+4,2AMINOBENZDEG-PWY,anthranilate degradation III (anaerobic)
+5,2ASDEG-PWY,orthanilate degradation
+6,2OXOBUTYRATECAT-PWY,2-oxobutanoate degradation II
+7,2PHENDEG-PWY,phenylethylamine degradation I
+8,3-HYDROXYPHENYLACETATE-DEGRADATION-PWY,4-Hydroxyphenylacetate Degradation
+9,4AMINOBUTMETAB-PWY,superpathway of 4-aminobutanoate degradation
+10,4-HYDROXYMANDELATE-DEGRADATION-PWY,4-hydroxymandelate degradation
+11,4TOLCARBDEG-PWY,4-toluenecarboxylate degradation
+12,6-HYDROXYCINEOLE-DEGRADATION-PWY,"1,8-cineole degradation"
+13,ACETATEUTIL-PWY,superpathway of acetate utilization and formation
+14,ACETOACETATE-DEG-PWY,acetoacetate degradation (to acetyl CoA)
+15,ADENOSYLHOMOCYSCAT-PWY,L-methionine salvage from L-homocysteine
+16,AEROBACTINSYN-PWY,aerobactin biosynthesis
+17,ALACAT2-PWY,L-alanine degradation II (to D-lactate)
+18,ALADEG-PWY,L-alanine degradation I
+19,ALANINE-DEG3-PWY,L-alanine degradation III
+20,ALANINE-SYN2-PWY,L-alanine biosynthesis II
+21,ALANINE-VALINESYN-PWY,L-alanine biosynthesis I
+22,ALKANEMONOX-PWY,two-component alkanesulfonate monooxygenase
+23,ALLANTOINDEG-PWY,superpathway of allantoin degradation in yeast
+24,ALL-CHORISMATE-PWY,superpathway of chorismate metabolism
+25,AMMASSIM-PWY,ammonia assimilation cycle III
+26,AMMOXID-PWY,ammonia oxidation I (aerobic)
+27,ANAEROFRUCAT-PWY,homolactic fermentation
+28,ANAGLYCOLYSIS-PWY,glycolysis III (from glucose)
+29,ANAPHENOXI-PWY,L-phenylalanine degradation II (anaerobic)
+30,ARABCAT-PWY,L-arabinose degradation I
+31,ARGASEDEG-PWY,L-arginine degradation I (arginase pathway)
+32,ARGDEG-III-PWY,L-arginine degradation IV (arginine decarboxylase/agmatine deiminase pathway)
+33,ARGDEG-IV-PWY,L-arginine degradation VIII (arginine oxidase pathway)
+34,ARGDEG-PWY,"Superpathway of L-Arginine, Putrescine, and 4-Aminobutanoate Degradation"
+35,ARGDEGRAD-PWY,L-arginine degradation V (arginine deiminase pathway)
+36,ARGDEG-V-PWY,L-arginine degradation X (arginine monooxygenase pathway)
+37,ARG-GLU-PWY,L-arginine degradation VII (arginase 3 pathway)
+38,ARGININE-SYN4-PWY,L-ornithine de novo  biosynthesis
+39,ARGORNPROST-PWY,"arginine, ornithine and proline interconversion"
+40,ARG+POLYAMINE-SYN,superpathway of arginine and polyamine biosynthesis
+41,ARG-PRO-PWY,L-arginine degradation VI (arginase 2 pathway)
+42,ARGSPECAT-PWY,spermine biosynthesis
+43,ARGSYNBSUB-PWY,L-arginine biosynthesis II (acetyl cycle)
+44,ARGSYN-PWY,L-arginine biosynthesis I (via L-ornithine)
+45,ARO-PWY,chorismate biosynthesis I
+46,ASPARAGINE-BIOSYNTHESIS,L-asparagine biosynthesis I
+47,ASPARAGINE-DEG1-PWY-1,L-asparagine degradation III (mammalian)
+48,ASPARAGINE-DEG1-PWY,L-asparagine degradation I
+49,ASPARAGINESYN-PWY,L-asparagine biosynthesis II
+50,ASPARTATE-DEG1-PWY,L-aspartate degradation I
+51,ASPARTATESYN-PWY,L-aspartate biosynthesis
+52,ASPASN-PWY,superpathway of L-aspartate and L-asparagine biosynthesis
+53,ASPSYNII-PWY,cyanide detoxification I
+54,AST-PWY,L-Arginine Degradation II (AST pathway)
+55,BENZCOA-PWY,anaerobic aromatic compound degradation (Thauera aromatica)
+56,BETA-ALA-DEGRADATION-I-PWY,_-alanine degradation I
+57,BETSYN-PWY,glycine betaine biosynthesis I (Gram-negative bacteria)
+58,BGALACT-PWY,lactose degradation III
+59,BIOTIN-BIOSYNTHESIS-PWY,biotin biosynthesis I
+60,BRANCHED-CHAIN-AA-SYN-PWY,superpathway of branched amino acid biosynthesis
+61,BSUBPOLYAMSYN-PWY,spermidine biosynthesis I
+62,CALVIN-PWY,Calvin-Benson-Bassham cycle
+63,CAMALEXIN-SYN,camalexin biosynthesis
+64,CARNMET-PWY,L-carnitine degradation I
+65,CAROTENOID-PWY,superpathway of carotenoid biosynthesis
+66,CATECHOL-ORTHO-CLEAVAGE-PWY,Catechol Degradation to _-Ketoadipate
+67,CENTBENZCOA-PWY,benzoyl-CoA degradation II (anaerobic)
+68,CENTFERM-PWY,pyruvate fermentation to butanoate
+69,CHLOROPHYLL-SYN,"chlorophyllide a biosynthesis I (aerobic, light-dependent)"
+70,CHOLINE-BETAINE-ANA-PWY,choline degradation I
+71,CITRULBIO-PWY,L-citrulline biosynthesis
+72,CITRULLINE-DEG-PWY,L-citrulline degradation
+73,CO2FORM-PWY,methanogenesis from methanol
+74,COA-PWY-1,coenzyme A biosynthesis II (mammalian)
+75,COA-PWY,coenzyme A biosynthesis I
+76,COBALSYN-PWY,adenosylcobalamin salvage from cobinamide I
+77,CODH-PWY,reductive acetyl coenzyme A pathway
+78,COLANSYN-PWY,colanic acid building blocks biosynthesis
+79,COMPLETE-ARO-PWY,superpathway of aromatic amino acid biosynthesis
+80,CRNFORCAT-PWY,creatinine degradation I
+81,CYANCAT-PWY,cyanate degradation
+82,CYCLOHEXANOL-OXIDATION-PWY,cyclohexanol degradation
+83,CYSTEINE-DEG-PWY,L-cysteine degradation I
+84,CYSTSYN-PWY,L-cysteine biosynthesis I
+85,DAPLYSINESYN-PWY,L-lysine biosynthesis I
+86,DARABCATK12-PWY,D-arabinose degradation I
+87,DARABCAT-PWY,D-arabinose degradation II
+88,DARABITOLUTIL-PWY,D-arabitol degradation
+89,DENITRIFICATION-PWY,nitrate reduction I (denitrification)
+90,DENOVOPURINE2-PWY,superpathway of purine nucleotides de novo biosynthesis II
+91,DESULFONATION-PWY,benzenesulfonate degradation
+92,DETOX1-PWY-1,reactive oxygen species degradation
+93,DETOX1-PWY,superoxide radicals degradation
+94,DHGLUCONATE-PYR-CAT-PWY,Glucose Degradation (Oxidative)
+95,DISSULFRED-PWY,sulfate reduction IV (dissimilatory)
+96,DTDPRHAMSYN-PWY,dTDP-L-rhamnose biosynthesis I
+97,ECASYN-PWY,enterobacterial common antigen biosynthesis
+98,ENTBACSYN-PWY,enterobactin biosynthesis
+99,ENTNER-DOUDOROFF-PWY,Entner-Doudoroff pathway I
+100,ERGOSTEROL-SYN-PWY,superpathway of ergosterol biosynthesis I
+101,ETHYL-PWY,ethylene biosynthesis I (plants)
+102,ETOH-ACETYLCOA-ANA-PWY,ethanol degradation I
+103,FAO-PWY,fatty acid _-oxidation I
+104,FASYN-ELONG-PWY,fatty acid elongation -- saturated
+105,FASYN-INITIAL-PWY,superpathway of fatty acid biosynthesis initiation (E. coli)
+106,FERMENTATION-PWY,mixed acid fermentation
+107,FESULFOX-PWY,sulfur oxidation II (Fe+3-dependent)
+108,FLUORENE-DEG-9-ONE-PWY,fluorene degradation I
+109,FOLSYN-PWY,superpathway of tetrahydrofolate biosynthesis and salvage
+110,FORMASS-PWY,formaldehyde oxidation IV (thiol-independent)
+111,FUCCAT-PWY,fucose degradation
+112,FUC-RHAMCAT-PWY,superpathway of fucose and rhamnose degradation
+113,GALACTARDEG-PWY,D-galactarate degradation I
+114,GALACTCAT-PWY,D-galactonate degradation
+115,GALACT-GLUCUROCAT-PWY,superpathway of hexuronide and hexuronate degradation
+116,GALACTITOLCAT-PWY,galactitol degradation
+117,GALACTUROCAT-PWY,D-galacturonate degradation I
+118,GALDEG-PWY,galactose degradation II
+119,GALLATE-DEGRADATION-II-PWY,gallate degradation I
+120,GALLATE-DEGRADATION-I-PWY,gallate degradation II
+121,GAMMAHEXCHLORDEG-PWY,&gamma;-hexachlorocyclohexane degradation
+122,GDPRHAMSYN-PWY,GDP-D-rhamnose biosynthesis
+123,GLCMANNANAUT-PWY,"superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation"
+124,GLNSYN-PWY,L-glutamine biosynthesis I
+125,GLUAMCAT-PWY,N-acetylglucosamine degradation I
+126,GLUCARDEG-PWY,D-glucarate degradation I
+127,GLUCARGALACTSUPER-PWY,superpathway of D-glucarate and D-galactarate degradation
+128,GLUCONEO-PWY,gluconeogenesis I
+129,GLUCONSUPER-PWY,D-gluconate degradation
+130,GLUCOSE1PMETAB-PWY,glucose and glucose-1-phosphate degradation
+131,GLUCUROCAT-PWY,superpathway of _-D-glucuronide and D-glucuronate degradation
+132,GLUDEG-II-PWY,L-glutamate degradation VII (to butanoate)
+133,GLUDEG-I-PWY,GABA shunt
+134,GLUGLNSYN-PWY,L-glutamate biosynthesis IV
+135,GLUTAMATE-DEG1-PWY,L-glutamate degradation I
+136,GLUTAMATE-SYN2-PWY,L-glutamate biosynthesis II
+137,GLUTAMINDEG-PWY,L-glutamine degradation I
+138,GLUTAMINEFUM-PWY,L-glutamine degradation II
+139,GLUTATHIONESYN-PWY,glutathione biosynthesis
+140,GLUTDEG-PWY,L-glutamate degradation II
+141,GLUTORN-PWY,L-ornithine biosynthesis
+142,GLUT-REDOX-PWY,glutathione redox reactions II
+143,GLUTSYNIII-PWY,L-glutamate biosynthesis III
+144,GLUTSYN-PWY,L-glutamate biosynthesis I
+145,GLYCEROLMETAB-PWY,glycerol degradation V
+146,GLYCGREAT-PWY,creatine biosynthesis
+147,GLYCINE-SYN2-PWY,glycine biosynthesis II
+148,GLYCLEAV-PWY,glycine cleavage
+149,GLYCOCAT-PWY,glycogen degradation I (bacterial)
+150,GLYCOGENSYNTH-PWY,glycogen biosynthesis I (from ADP-D-Glucose)
+151,GLYCOLATEMET-PWY,glycolate and glyoxylate degradation I
+152,GLYCOL-GLYOXDEG-PWY,superpathway of glycol metabolism and degradation
+153,GLYCOLYSIS-E-D,superpathway of glycolysis and Entner-Doudoroff
+154,GLYCOLYSIS,glycolysis I (from glucose 6-phosphate)
+155,GLYCOLYSIS-TCA-GLYOX-BYPASS,"superpathway of glycolysis, pyruvate dehydrogenase, TCA, and glyoxylate bypass"
+156,GLYOXDEG-PWY,glycolate and glyoxylate degradation II
+157,GLYOXYLATE-BYPASS,glyoxylate cycle
+158,GLYSYN-ALA-PWY,glycine biosynthesis III
+159,GLYSYN-PWY,glycine biosynthesis I
+160,GLYSYN-THR-PWY,glycine biosynthesis IV
+161,GOLPDLCAT-PWY,"superpathway of glycerol degradation to 1,3-propanediol"
+162,HCAMHPDEG-PWY,3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-oxopent-4-enoate
+163,HEME-BIOSYNTHESIS-II,heme biosynthesis I (aerobic)
+164,HEMESYN2-PWY,heme biosynthesis II (anaerobic)
+165,HEXITOLDEGSUPER-PWY,superpathway of hexitol degradation (bacteria)
+166,HEXPPSYN-PWY,hexaprenyl diphosphate biosynthesis
+167,HISDEG-PWY,L-histidine degradation I
+168,HISHP-PWY,L-histidine degradation VI
+169,HISTDEG-PWY,L-histidine degradation IV
+170,HISTSYN-PWY,L-histidine biosynthesis
+171,HOMOCYSDEGR-PWY,L-cysteine biosynthesis III (from L-homocysteine)
+172,HOMOSER-METSYN-PWY,L-methionine biosynthesis I
+173,HOMOSERSYN-PWY,L-homoserine biosynthesis
+174,HOMOSER-THRESYN-PWY,L-threonine biosynthesis
+175,HSERMETANA-PWY,L-methionine biosynthesis III
+176,HYDROXYPRODEG-PWY,trans-4-hydroxy-L-proline degradation I
+177,IDNCAT-PWY,L-idonate degradation
+178,ILEUDEG-PWY,L-isoleucine degradation I
+179,ILEUSYN-PWY,L-isoleucine biosynthesis I (from threonine)
+180,KDO-LIPASYN-PWY,(Kdo)2-lipid A biosynthesis I
+181,KDO-NAGLIPASYN-PWY,superpathway of (Kdo)2-lipid A biosynthesis
+182,KDOSYN-PWY,Kdo transfer to lipid IVA I
+183,KETOGLUCONMET-PWY,ketogluconate metabolism
+184,LACTOSECAT-PWY,lactose and galactose degradation I
+185,LACTOSEUTIL-PWY,lactose degradation II
+186,LARABITOLUTIL-PWY,xylitol degradation
+187,LCYSDEG-PWY,L-cysteine degradation II
+188,LEU-DEG2-PWY,L-leucine degradation I
+189,LEUSYN-PWY,L-leucine biosynthesis
+190,LIPA-CORESYN-PWY,Lipid A-core biosynthesis
+191,LIPAS-PWY,triacylglycerol degradation
+192,LIPASYN-PWY,phospholipases
+193,LPSSYN-PWY,superpathway of lipopolysaccharide biosynthesis
+194,LYSDEGII-PWY,L-lysine degradation III
+195,LYSINE-AMINOAD-PWY,L-lysine biosynthesis IV
+196,LYSINE-DEG1-PWY,L-lysine degradation XI (mammalian)
+197,LYXMET-PWY,L-lyxose degradation
+198,MALATE-ASPARTATE-SHUTTLE-PWY,L-aspartate degradation II
+199,MALTOSECAT-PWY,maltose degradation
+200,MANNCAT-PWY,D-mannose degradation
+201,MANNIDEG-PWY,mannitol degradation I
+202,MANNOSYL-CHITO-DOLICHOL-BIOSYNTHESIS,"protein N-glycosylation (eukaryotic, high mannose)"
+203,M-CRESOL-DEGRADATION-PWY,m-cresol degradation
+204,MENAQUINONESYN-PWY,menaquinol-8 biosynthesis
+205,METH-ACETATE-PWY,methanogenesis from acetate
+206,METHANOGENESIS-PWY,methanogenesis from H2 and CO2
+207,METHFORM-PWY,methyl-coenzyme M reduction to methane
+208,METHGLYUT-PWY,superpathway of methylglyoxal degradation
+209,METHIONINE-DEG1-PWY,L-methionine degradation I (to L-homocysteine)
+210,METHYLGALLATE-DEGRADATION-PWY,methylgallate degradation
+211,MET-SAM-PWY,superpathway of S-adenosyl-L-methionine biosynthesis
+212,MGLDLCTANA-PWY,methylglyoxal degradation VI
+213,N2FIX-PWY,nitrogen fixation I (ferredoxin)
+214,NAD-BIOSYNTHESIS-III,NAD biosynthesis III
+215,NAD-BIOSYNTHESIS-II,NAD salvage pathway II
+216,NADPHOS-DEPHOS-PWY-1,NAD phosphorylation and dephosphorylation II (mammalian)
+217,NADPHOS-DEPHOS-PWY,NAD phosphorylation and dephosphorylation I
+218,NADSYN-PWY,NAD biosynthesis II (from tryptophan)
+219,NAGLIPASYN-PWY,lipid IVA biosynthesis
+220,NONMEVIPP-PWY,methylerythritol phosphate pathway I
+221,NONOXIPENT-PWY,pentose phosphate pathway (non-oxidative branch)
+222,NOPALINEDEG-PWY,nopaline degradation
+223,NPGLUCAT-PWY,Entner-Doudoroff pathway II (non-phosphorylative)
+224,OANTIGEN-PWY,O-antigen building blocks biosynthesis (E. coli)
+225,OCTOPINEDEG-PWY,octopine degradation
+226,ORN-AMINOPENTANOATE-CAT-PWY,L-ornithine degradation I (L-proline biosynthesis)
+227,ORNARGDEG-PWY,Superpathway of L-Arginine and L-Ornithine Degradation
+228,ORNDEG-PWY,superpathway of ornithine degradation
+229,OXIDATIVEPENT-PWY,pentose phosphate pathway (oxidative branch)
+230,P101-PWY,ectoine biosynthesis
+231,P105-PWY,TCA cycle IV (2-oxoglutarate decarboxylase)
+232,P108-PWY,pyruvate fermentation to propanoate I
+233,P121-PWY,adenine and adenosine salvage I
+234,P122-PWY,heterolactic fermentation
+235,P124-PWY,Bifidobacterium shunt
+236,P125-PWY,"superpathway of (R,R)-butanediol biosynthesis"
+237,P141-PWY,atrazine degradation I (aerobic)
+238,P142-PWY,pyruvate fermentation to acetate I
+239,P161-PWY,acetylene degradation
+240,P162-PWY,L-glutamate degradation V (via hydroxyglutarate)
+241,P163-PWY,L-lysine fermentation to acetate and butanoate
+242,P164-PWY,purine nucleobases degradation I (anaerobic)
+243,P165-PWY,superpathway of purines degradation in plants
+244,P181-PWY,nicotine degradation I (pyridine pathway)
+245,P183-PWY,catechol degradation to 2-oxopent-4-enoate I
+246,P184-PWY,protocatechuate degradation I (meta-cleavage pathway)
+247,P185-PWY,formaldehyde assimilation III (dihydroxyacetone cycle)
+248,P201-PWY,nitroglycerin degradation
+249,P203-PWY,sulfur disproportionation I (anaerobic)
+250,P21-PWY,pentose phosphate pathway (partial)
+251,P221-PWY,octane oxidation
+252,P222-PWY,sulfide oxidation I (sulfide-quinone reductase)
+253,P224-PWY,sulfate reduction V (dissimilatory)
+254,P23-PWY,reductive TCA cycle I
+255,P241-PWY,coenzyme B biosynthesis
+256,P261-PWY,coenzyme M biosynthesis I
+257,P281-PWY,3-phenylpropanoate degradation
+258,P282-PWY,nitrite oxidation
+259,P283-PWY,hydrogen oxidation I (aerobic)
+260,P2-PWY,citrate lyase activation
+261,P301-PWY,galena oxidation
+262,P302-PWY,L-sorbose degradation
+263,P303-PWY,ammonia oxidation II (anaerobic)
+264,P321-PWY,benzoyl-CoA degradation III (anaerobic)
+265,P341-PWY,glycolysis V (Pyrococcus)
+266,P342-PWY,orcinol degradation
+267,P343-PWY,resorcinol degradation
+268,P344-PWY,superpathway of acrylonitrile degradation
+269,P345-PWY,aldoxime degradation
+270,P381-PWY,adenosylcobalamin biosynthesis II (late cobalt incorporation)
+271,P3-PWY,gallate degradation III (anaerobic)
+272,P401-PWY,cyanide degradation
+273,P41-PWY,pyruvate fermentation to acetate and lactate I
+274,P421-PWY,4-nitrotoluene degradation I
+275,P42-PWY,incomplete reductive TCA cycle
+276,P441-PWY,superpathway of N-acetylneuraminate degradation
+277,P461-PWY,"hexitol fermentation to lactate, formate, ethanol and acetate"
+278,P481-PWY,adamantanone degradation
+279,P482-PWY,arsonoacetate degradation
+280,P483-PWY,phosphonoacetate degradation
+281,P4-PWY,"superpathway of L-lysine, L-threonine and L-methionine biosynthesis I"
+282,P541-PWY,glycine betaine biosynthesis IV (from glycine)
+283,P542-PWY,choline-O-sulfate degradation
+284,P561-PWY,L-proline betaine degradation
+285,P562-PWY,myo-inositol degradation I
+286,P581-PWY,thiocyanate degradation I
+287,P601-PWY,(+)-camphor degradation
+288,P621-PWY,nylon-6 oligomer degradation
+289,P641-PWY,phenylmercury acetate degradation
+290,P661-PWY,dibenzo-p-dioxin degradation
+291,P662-PWY,dibenzofuran degradation
+292,PANTO-PWY,phosphopantothenate biosynthesis I
+293,PANTOSYN-PWY,pantothenate and coenzyme A biosynthesis I
+294,PARATHION-DEGRADATION-PWY,parathion degradation
+295,PCEDEG-PWY,tetrachloroethene degradation
+296,PCPDEG-PWY,pentachlorophenol degradation
+297,PENTOSE-P-PWY,pentose phosphate pathway
+298,PEPTIDOGLYCANSYN-PWY,peptidoglycan biosynthesis I (meso-diaminopimelate containing)
+299,PHENOLDEG-PWY,phenol degradation II (anaerobic)
+300,PHENYLALANINE-DEG1-PWY,L-phenylalanine degradation I (aerobic)
+301,PHESYN,L-phenylalanine biosynthesis I
+302,PHOSLIPSYN2-PWY,superpathway of phospholipid biosynthesis II (plants)
+303,PHOSLIPSYN-PWY,superpathway of phospholipid biosynthesis I (bacteria)
+304,PHOSPHONOTASE-PWY,2-aminoethylphosphonate degradation I
+305,PHOTOALL-PWY,oxygenic photosynthesis
+306,PLPSAL-PWY,pyridoxal 5'-phosphate salvage I
+307,POLYAMINSYN3-PWY,superpathway of polyamine biosynthesis II
+308,POLYAMSYN-PWY,superpathway of polyamine biosynthesis I
+309,POLYISOPRENSYN-PWY,polyisoprenoid biosynthesis (E. coli)
+310,PPGPPMET-PWY,ppGpp biosynthesis
+311,PROPFERM-PWY,L-alanine fermentation to propanoate and acetate
+312,PROPIONMET-PWY,propanoyl CoA degradation I
+313,PROSYN-PWY,L-proline biosynthesis I
+314,PROTOCATECHUATE-ORTHO-CLEAVAGE-PWY,protocatechuate degradation II (ortho-cleavage pathway)
+315,PROUT-PWY,L-proline degradation
+316,PRPP-PWY,"superpathway of histidine, purine, and pyrimidine biosynthesis"
+317,PUTDEG-PWY,putrescine degradation I
+318,PWY0-1021,L-alanine biosynthesis III
+319,PWY0-1061,superpathway of L-alanine biosynthesis
+320,PWY0-1182,trehalose degradation II (trehalase)
+321,PWY0-1221,putrescine degradation II
+322,PWY0-1241,ADP-L-glycero-_-D-manno-heptose biosynthesis
+323,PWY0-1261,anhydromuropeptides recycling
+324,PWY0-1264,biotin-carboxyl carrier protein assembly
+325,PWY0-1275,lipoate biosynthesis and incorporation II
+326,PWY0-1277,3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation
+327,PWY0-1280,ethylene glycol degradation
+328,PWY0-1295,pyrimidine ribonucleosides degradation
+329,PWY0-1296,purine ribonucleosides degradation
+330,PWY0-1297,superpathway of purine deoxyribonucleosides degradation
+331,PWY0-1298,superpathway of pyrimidine deoxyribonucleosides degradation
+332,PWY0-1299,arginine dependent acid resistance
+333,PWY0-1300,2-O-&alpha;-mannosyl-D-glycerate degradation
+334,PWY0-1301,melibiose degradation
+335,PWY0-1303,aminopropylcadaverine biosynthesis
+336,PWY0-1305,glutamate dependent acid resistance
+337,PWY0-1306,L-galactonate degradation
+338,PWY0-1309,chitobiose degradation
+339,PWY0-1312,acetate formation from acetyl-CoA I
+340,PWY0-1313,acetate conversion to acetyl-CoA
+341,PWY0-1314,fructose degradation
+342,PWY0-1315,L-lactaldehyde degradation (anaerobic)
+343,PWY0-1317,L-lactaldehyde degradation (aerobic)
+344,PWY0-1319,CDP-diacylglycerol biosynthesis II
+345,PWY0-1321,nitrate reduction III (dissimilatory)
+346,PWY0-1324,N-acetylneuraminate and N-acetylmannosamine degradation I
+347,PWY0-1325,superpathway of L-asparagine biosynthesis
+348,PWY0-1329,succinate to cytochrome bo oxidase electron transfer
+349,PWY0-1334,NADH to cytochrome bd oxidase electron transfer I
+350,PWY0-1335,NADH to cytochrome bo oxidase electron transfer I
+351,PWY0-1336,NADH to fumarate electron transfer
+352,PWY0-1337,oleate _-oxidation
+353,PWY0-1338,polymyxin resistance
+354,PWY0-1347,NADH to trimethylamine N-oxide electron transfer
+355,PWY0-1348,NADH to dimethyl sulfoxide electron transfer
+356,PWY0-1352,nitrate reduction VIII (dissimilatory)
+357,PWY0-1353,succinate to cytochrome bd oxidase electron transfer
+358,PWY0-1355,formate to trimethylamine N-oxide electron transfer
+359,PWY0-1356,formate to dimethyl sulfoxide electron transfer
+360,PWY0-1391,S-methyl-5'-thioadenosine degradation IV
+361,PWY0-1415,superpathway of heme biosynthesis from uroporphyrinogen-III
+362,PWY0-1433,tetrahydromonapterin biosynthesis
+363,PWY0-1465,D-malate degradation
+364,PWY0-1466,trehalose degradation VI (periplasmic)
+365,PWY0-1471,uracil degradation III
+366,PWY0-1477,ethanolamine utilization
+367,PWY0-1479,tRNA processing
+368,PWY0-1507,biotin biosynthesis from 8-amino-7-oxononanoate I
+369,PWY0-1517,sedoheptulose bisphosphate bypass
+370,PWY0-1527,curcumin degradation
+371,PWY0-1533,methylphosphonate degradation I
+372,PWY0-1534,hydrogen sulfide biosynthesis I
+373,PWY0-1535,D-serine degradation
+374,PWY0-1544,proline to cytochrome bo oxidase electron transfer
+375,PWY0-1546,muropeptide degradation
+376,PWY0-1554,5-(carboxymethoxy)uridine biosynthesis
+377,PWY0-1561,glycerol-3-phosphate to cytochrome bo oxidase electron transfer
+378,PWY0-1565,D-lactate to cytochrome bo oxidase electron transport
+379,PWY0-1567,NADH to cytochrome bo oxidase electron transfer II
+380,PWY0-1568,NADH to cytochrome bd oxidase electron transport II
+381,PWY0-1569,autoinducer AI-2 degradation
+382,PWY0-1576,hydrogen to fumarate electron transfer
+383,PWY0-1577,hydrogen to dimethyl sulfoxide electron transfer
+384,PWY0-1578,hydrogen to trimethylamine N-oxide electron transfer
+385,PWY0-1581,nitrate reduction IX (dissimilatory)
+386,PWY0-1582,glycerol-3-phosphate to fumarate electron transfer
+387,PWY0-1584,"nitrate reduction X (periplasmic, dissimilatory)"
+388,PWY0-1586,peptidoglycan maturation (meso-diaminopimelate containing)
+389,PWY0-162,superpathway of pyrimidine ribonucleotides de novo biosynthesis
+390,PWY0-166,superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis (E. coli)
+391,PWY0-301,"L-ascorbate degradation I (bacterial, anaerobic)"
+392,PWY0-321,Phenylacetate Degradation I (Aerobic)
+393,PWY0-381,glycerol and glycerophosphodiester degradation
+394,PWY0-41,allantoin degradation IV (anaerobic)
+395,PWY0-42,2-methylcitrate cycle I
+396,PWY0-43,conversion of succinate to propanoate
+397,PWY0-44,D-allose degradation
+398,PWY0-461,L-lysine degradation I
+399,PWY0-501,lipoate biosynthesis and incorporation I
+400,PWY0-521,fructoselysine and psicoselysine degradation
+401,PWY0-522,lipoate salvage I
+402,PWY0-541,cyclopropane fatty acid (CFA) biosynthesis
+403,PWY0-662,PRPP biosynthesis I
+404,PWY0-781,aspartate superpathway
+405,PWY0-823,L-arginine degradation III (arginine decarboxylase/agmatinase pathway)
+406,PWY0-845,superpathway of pyridoxal 5'-phosphate biosynthesis and salvage
+407,PWY0-862,(5Z)-dodec-5-enoate biosynthesis
+408,PWY0-901,L-selenocysteine biosynthesis I (bacteria)
+409,PWY0-981,taurine degradation IV
+410,PWY-0,putrescine degradation III
+411,PWY-1001,cellulose biosynthesis
+412,PWY-101,photosynthesis light reactions
+413,PWY-102,gibberellin inactivation I (2_-hydroxylation)
+414,PWY-1042,glycolysis IV (plant cytosol)
+415,PWY-1061,homogalacturonan biosynthesis
+416,PWY-1081,homogalacturonan degradation
+417,PWY-1121,suberin monomers biosynthesis
+418,PWY-112,lupeol biosynthesis
+419,PWY-1164,carbon disulfide oxidation I (anaerobic)
+420,PWY-116,coniferin metabolism
+421,PWY-1186,L-homomethionine biosynthesis
+422,PWY-1187,glucosinolate biosynthesis from homomethionine
+423,PWY-1263,taurine degradation I
+424,PWY-1264,taurine degradation II
+425,PWY-1269,CMP-3-deoxy-D-manno-octulosonate biosynthesis I
+426,PWY-1281,sulfoacetaldehyde degradation I
+427,PWY1-2,L-alanine degradation IV
+428,PWY-12,pentaketide chromone biosynthesis
+429,PWY-1341,phenylacetate degradation II (anaerobic)
+430,PWY-1361,benzoyl-CoA degradation I (aerobic)
+431,PWY-1381,fluorene degradation II
+432,PWY1-3,polyhydroxybutanoate biosynthesis
+433,PWY-13,superpathway of tetrahydroxyxanthone biosynthesis
+434,PWY-1422,vitamin E biosynthesis (tocopherols)
+435,PWY-142,m-xylene degradation (anaerobic)
+436,PWY-1501,mandelate degradation I
+437,PWY-1541,superpathway of taurine degradation
+438,PWY-1581,plastoquinol-9 biosynthesis I
+439,PWY-1622,formaldehyde assimilation I (serine pathway)
+440,PWY-1641,methane oxidation to methanol I
+441,PWY-1701,methanol and methylamine oxidation to formaldehyde
+442,PWY-1722,"formate reduction to 5,10-methylenetetrahydrofolate"
+443,PWY-1723,formaldehyde oxidation V (H4MPT pathway)
+444,PWY-1741,indole-3-acetyl-ester conjugate biosynthesis
+445,PWY-1781,_-alanine degradation II
+446,PWY-1782,superpathway of indole-3-acetate conjugate biosynthesis
+447,PWY-1801,formaldehyde oxidation II (glutathione-dependent)
+448,PWY-181,photorespiration
+449,PWY-1822,indole-3-acetate activation I
+450,PWY-1861,formaldehyde assimilation II (RuMP Cycle)
+451,PWY-1881,formate oxidation to CO2
+452,PWY-1882,superpathway of C1 compounds oxidation to CO2
+453,PWY-1901,aurone biosynthesis
+454,PWY-1921,indole-3-acetate activation II
+455,PWY-1961,indole-3-acetate degradation I
+456,PWY-1962,indole-3-acetate degradation II
+457,PWY-1981,indole-3-acetate degradation III
+458,PWY1A0-6325,actinorhodin biosynthesis
+459,PWY1F-353,glycine betaine biosynthesis III (plants)
+460,PWY1F-467,"phenylpropanoid biosynthesis, initial reactions"
+461,PWY1F-823,leucopelargonidin and leucocyanidin biosynthesis
+462,PWY1F-FLAVSYN,flavonoid biosynthesis
+463,PWY1G-0,mycothiol biosynthesis
+464,PWY1G-126,mycothiol oxidation
+465,PWY1G-170,formaldehyde oxidation III (mycothiol-dependent)
+466,PWY1G-1,mycothiol-mediated detoxification
+467,PWY-1,lathyrine biosynthesis
+468,PWY-2002,isoflavonoid biosynthesis I
+469,PWY-2021,indole-3-acetate degradation IV
+470,PWY-2055,superpathway of pterocarpan biosynthesis (via daidzein)
+471,PWY-2083,isoflavonoid biosynthesis II
+472,PWY-2161B,glutamate removal from folates
+473,PWY-2161,folate polyglutamylation
+474,PWY-2181,free phenylpropanoid acid biosynthesis
+475,PWY-2201,folate transformations I
+476,PWY-2221,Entner-Doudoroff pathway III (semi-phosphorylative)
+477,PWY-2229,superpathway of pterocarpan biosynthesis (via formononetin)
+478,PWY-2242,ammonia oxidation III
+479,PWY-2261,ascorbate glutathione cycle
+480,PWY-2301,myo-inositol biosynthesis
+481,PWY-2321,formononetin biosynthesis
+482,PWY-2343,daidzein conjugates interconversion
+483,PWY-2345,genistein conjugates interconversion
+484,PWY-2361,3-oxoadipate degradation
+485,PWY-2381,4-nitrobenzoate degradation
+486,PWY-241,"C4 photosynthetic carbon assimilation cycle, NADP-ME type"
+487,PWY-2421,indole-3-acetate degradation VIII (bacterial)
+488,PWY-2463,medicarpin biosynthesis
+489,PWY-2464,maackiain biosynthesis
+490,PWY-2467,pisatin biosynthesis
+491,PWY-2501,fatty acid &alpha;-oxidation I
+492,PWY-2503,benzoate degradation I (aerobic)
+493,PWY-2504,superpathway of aromatic compound degradation via 3-oxoadipate
+494,PWY-2541,plant sterol biosynthesis
+495,PWY-2561,medicarpin conjugates interconversion
+496,PWY-2582,brassinosteroid biosynthesis II
+497,PWY-2601,isethionate degradation
+498,PWY-2622,trehalose biosynthesis IV
+499,PWY-2661,trehalose biosynthesis V
+500,PWY-2681,trans-zeatin biosynthesis
+501,PWY-2701,maackiain conjugates interconversion
+502,PWY-2721,trehalose degradation III
+503,PWY-2722,trehalose degradation IV
+504,PWY-2723,trehalose degradation V
+505,PWY-2724,alkane oxidation
+506,PWY-2761,glyceollin biosynthesis I
+507,PWY-2762,glyceollin biosynthesis II
+508,PWY-2781,cis-zeatin biosynthesis
+509,PWY-2821,glucosinolate biosynthesis from phenylalanine
+510,PWY-282,cuticular wax biosynthesis
+511,PWY-283,benzoate degradation II (aerobic and anaerobic)
+512,PWY-2841,cytokinins degradation
+513,PWY-2861,biochanin A conjugates interconversion
+514,PWY-2881,cytokinins 7-N-glucoside biosynthesis
+515,PWY-2901,cytokinins 9-N-glucoside biosynthesis
+516,PWY-2902,cytokinin-O-glucosides biosynthesis
+517,PWY-2904,formononetin conjugates interconversion
+518,PWY-2921,capsidiol biosynthesis
+519,PWY-2941,L-lysine biosynthesis II
+520,PWY-2942,L-lysine biosynthesis III
+521,PWY-2961,sesquiterpenoid phytoalexins biosynthesis
+522,PWY-2981,diterpene phytoalexins precursors biosynthesis
+523,PWY2OL-4,superpathway of linalool biosynthesis
+524,PWY-2,putrescine degradation IV
+525,PWY-3001,superpathway of L-isoleucine biosynthesis I
+526,PWY-301,cyclohexane-1-carboxylate degradation (anaerobic)
+527,PWY-3022,linamarin biosynthesis
+528,PWY-3041,monoterpene biosynthesis
+529,PWY-3042,phaseollin biosynthesis
+530,PWY-3061,menthol biosynthesis
+531,PWY-3081,L-lysine biosynthesis V
+532,PWY-3097,superpathway of isoflavonoids (via naringenin)
+533,PWY-3101,flavonol biosynthesis
+534,PWY-3121,linamarin degradation
+535,PWY-3161,indole-3-acetate biosynthesis III (bacteria)
+536,PWY-3162,L-tryptophan degradation V (side chain pathway)
+537,PWY-3181,L-tryptophan degradation VI (via tryptamine)
+538,PWY-31,canavanine degradation
+539,PWY-321,cutin biosynthesis
+540,PWY-3221,dTDP-L-rhamnose biosynthesis II
+541,PWY-3261,UDP-L-rhamnose biosynthesis
+542,PWY-3282,superpathway of ammonia assimilation (plants)
+543,PWY-3301,sinapate ester biosynthesis
+544,PWY-3341,L-proline biosynthesis III
+545,PWY-3385,choline biosynthesis I
+546,PWY-3461,L-tyrosine biosynthesis II
+547,PWY-3462,L-phenylalanine biosynthesis II
+548,PWY-3481,superpathway of L-phenylalanine and L-tyrosine biosynthesis
+549,PWY-3502,superpathway of NAD biosynthesis in eukaryotes
+550,PWY-3542,choline biosynthesis II
+551,PWY-3561,choline biosynthesis III
+552,PWY-3581,(S)-reticuline biosynthesis I
+553,PWY-3602,L-carnitine degradation II
+554,PWY-361,phenylpropanoid biosynthesis
+555,PWY-3621,&gamma;-butyrobetaine degradation
+556,PWY-3641,L-carnitine degradation III
+557,PWY-3661-1,glycine betaine degradation II (mammalian)
+558,PWY-3661,glycine betaine degradation I
+559,PWY-3721,choline degradation II
+560,PWY-3722,glycine betaine biosynthesis II (Gram-positive bacteria)
+561,PWY-3781,aerobic respiration I (cytochrome c)
+562,PWY-3801,sucrose degradation II (sucrose synthase)
+563,PWY-381,nitrate reduction II (assimilatory)
+564,PWY-3821,galactose degradation III
+565,PWY-3841,folate transformations II
+566,PWY-3861,mannitol degradation II
+567,PWY-3881,mannitol biosynthesis
+568,PWY-3901,berberine biosynthesis
+569,PWY-3941,_-alanine biosynthesis II
+570,PWY-3961,phosphopantothenate biosynthesis II
+571,PWY-3981,_-alanine biosynthesis I
+572,PWY-3982,uracil degradation I (reductive)
+573,PWY3DJ-11281,sphingomyelin metabolism
+574,PWY3DJ-11470,sphingosine and sphingosine-1-phosphate metabolism
+575,PWY3DJ-12,ceramide de novo biosynthesis
+576,PWY3DJ-35471,L-ascorbate biosynthesis IV
+577,PWY3O-1109,superpathway of 4-hydroxybenzoate biosynthesis (yeast)
+578,PWY3O-19,ubiquinol-6 biosynthesis from 4-hydroxybenzoate (eukaryotic)
+579,PWY3O-246,"(R,R)-butanediol degradation"
+580,PWY3O-355,stearate biosynthesis III (fungi)
+581,PWY3O-4106,NAD salvage pathway III
+582,PWY3O-4108,L-tyrosine degradation III
+583,PWY3O-440,acetoin biosynthesis III
+584,PWY3O-450,phosphatidylcholine biosynthesis I
+585,PWY3O-6,"dehydro-D-arabinono-1,4-lactone biosynthesis"
+586,PWY-3,putrescine degradation V
+587,PWY-4002,L-asparagine degradation II
+588,PWY-401,galactolipid biosynthesis I
+589,PWY-4021,_-alanine betaine biosynthesis
+590,PWY-4041,&gamma;-glutamyl cycle
+591,PWY-4061,glutathione-mediated detoxification I
+592,PWY-4081,glutathione redox reactions I
+593,PWY-40,putrescine biosynthesis I
+594,PWY-4101,D-sorbitol degradation I
+595,PWY-4121,glutathionylspermidine biosynthesis
+596,PWY-4161,superpathway of benzoxazinoid glucosides biosynthesis
+597,PWY-4181,glutathione amide metabolism
+598,PWY-4201,volatile cinnamoic ester biosynthesis
+599,PWY-4202,arsenate detoxification I (glutaredoxin)
+600,PWY-4203,volatile benzenoid biosynthesis I (ester formation)
+601,PWY-4221,pantothenate and coenzyme A biosynthesis II (plants)
+602,PWY-4261,glycerol degradation I
+603,PWY-4281,L-proline biosynthesis IV
+604,PWY-4302,aerobic respiration III (alternative oxidase pathway)
+605,PWY-4321,L-glutamate degradation IV
+606,PWY-4341,L-glutamate biosynthesis V
+607,PWY-4361,S-methyl-5-thio-&alpha;-D-ribose 1-phosphate degradation
+608,PWY-4381,fatty acid biosynthesis initiation I
+609,PWY-43,putrescine biosynthesis II
+610,PWY-4421,curcumin glucoside biosynthesis
+611,PWY-4441,DIMBOA-glucoside activation
+612,PWY-4502,wighteone and luteone biosynthesis
+613,PWY-4521,arsenite oxidation I (respiratory)
+614,PWY-4601,arsenate reduction (respiratory)
+615,PWY-4621,arsenate detoxification II (glutaredoxin)
+616,PWY-4661,1D-myo-inositol hexakisphosphate biosynthesis III (Spirodela polyrrhiza)
+617,PWY-4681,kievitone biosynthesis
+618,PWY-46,putrescine biosynthesis III
+619,PWY-4702,phytate degradation I
+620,PWY-4722,creatinine degradation II
+621,PWY-4741,creatinine degradation III
+622,PWY-4762,superpathway of choline biosynthesis
+623,PWY-4781,phytate degradation II
+624,PWY-4801,aloesone biosynthesis I
+625,PWY-481,ethylbenzene degradation (anaerobic)
+626,PWY-4821,UDP-D-xylose biosynthesis
+627,PWY-4841,UDP-&alpha;-D-glucuronate biosynthesis (from myo-inositol)
+628,PWY-4861,UDP-D-galacturonate biosynthesis I (from UDP-D-glucuronate)
+629,PWY490-3,nitrate reduction VI (assimilatory)
+630,PWY490-4,L-asparagine biosynthesis III (tRNA-dependent)
+631,PWY-4921,protein citrullination
+632,PWY-4922,6-methoxymellein biosynthesis
+633,PWY-4942,sterculate biosynthesis
+634,PWY-4961,_-pyrazole-1-ylalanine biosynthesis
+635,PWY-4981,L-proline biosynthesis II (from arginine)
+636,PWY-4983,L-citrulline-nitric oxide cycle
+637,PWY-4984,urea cycle
+638,PWY-4985,mimosine biosynthesis
+639,PWY4FS-11,L-ascorbate biosynthesis II (L-gulose pathway)
+640,PWY4FS-12,VTC2 cycle
+641,PWY4FS-13,extended VTC2 cycle
+642,PWY4FS-17,abscisic acid biosynthesis shunt
+643,PWY4FS-2,phosphatidylcholine biosynthesis II
+644,PWY4FS-3,phosphatidylcholine biosynthesis III
+645,PWY4FS-4,phosphatidylcholine biosynthesis IV
+646,PWY4FS-5,superpathway of phosphatidylcholine biosynthesis
+647,PWY4FS-6,phosphatidylethanolamine biosynthesis II
+648,PWY4FS-7,phosphatidylglycerol biosynthesis I (plastidic)
+649,PWY4FS-8,phosphatidylglycerol biosynthesis II (non-plastidic)
+650,PWY4LZ-257,Superpathway of Fermentation (Chlamydomonas reinhardtii)
+651,PWY-4,UDP-D-galacturonate biosynthesis II (from D-galacturonate)
+652,PWY-5001,tetrahydroxyxanthone biosynthesis (from benzoate)
+653,PWY-5002,tetrahydroxyxanthone biosynthesis (from 3-hydroxybenzoate)
+654,PWY-5004,superpathway of L-citrulline metabolism
+655,PWY-5005,biotin biosynthesis II
+656,PWY-5021,willardiine and isowillardiine biosynthesis
+657,PWY-5022,4-aminobutanoate degradation V
+658,PWY-5024,L-arginine degradation XI
+659,PWY-5025,indole-3-acetate biosynthesis IV (bacteria)
+660,PWY-5026,indole-3-acetate biosynthesis V (bacteria and fungi)
+661,PWY-5027,phylloquinol biosynthesis
+662,PWY-5028,L-histidine degradation II
+663,PWY-5029,imidazole-lactate degradation
+664,PWY-5030,L-histidine degradation III
+665,PWY-5031,L-histidine degradation V
+666,PWY-5032,ent-kaurene biosynthesis I
+667,PWY-5033,nicotinate degradation II
+668,PWY-5034,GA12 biosynthesis
+669,PWY-5035,gibberellin biosynthesis III (early C-13 hydroxylation)
+670,PWY-5036,gibberellin biosynthesis II (early C-3 hydroxylation)
+671,PWY-5037,caffeine biosynthesis I
+672,PWY-5038,caffeine biosynthesis II (via paraxanthine)
+673,PWY-5039,theobromine biosynthesis I
+674,PWY-5040,theobromine biosynthesis II (via xanthine)
+675,PWY-5041,S-adenosyl-L-methionine cycle II
+676,PWY-5044,purine nucleotides degradation I (plants)
+677,PWY-5045,pinosylvin metabolism
+678,PWY-5046,2-oxoisovalerate decarboxylation to isobutanoyl-CoA
+679,PWY-5047,gibberellin biosynthesis IV (Gibberella fujikuroi)
+680,PWY-5048,rosmarinic acid biosynthesis I
+681,PWY-5049,rosmarinic acid biosynthesis II
+682,PWY-5052,superpathway of gibberellin biosynthesis
+683,PWY-5053,superpathway of gibberellin GA12 biosynthesis
+684,PWY-5054,sorbitol biosynthesis I
+685,PWY-5055,nicotinate degradation III
+686,PWY-5057,L-valine degradation II
+687,PWY-5059,pinobanksin biosynthesis
+688,PWY-5060,luteolin biosynthesis
+689,PWY-5061,"6,7,4'-trihydroxyisoflavone biosynthesis"
+690,PWY-5062,superpathway of nicotinate degradation
+691,PWY-5063,phytyl diphosphate biosynthesis
+692,PWY-5064,chlorophyll a biosynthesis II
+693,PWY-5067,glycogen biosynthesis II (from UDP-D-Glucose)
+694,PWY-5068,chlorophyll cycle
+695,PWY-5070,"gibberellin biosynthesis I (non C-3, non C-13 hydroxylation)"
+696,PWY-5071,superpathway of rosmarinic acid biosynthesis
+697,PWY-5074,mevalonate degradation
+698,PWY-5075,L-leucine degradation II
+699,PWY-5076,L-leucine degradation III
+700,PWY-5078,L-isoleucine degradation II
+701,PWY-5079,L-phenylalanine degradation III
+702,PWY-5080,very long chain fatty acid biosynthesis I
+703,PWY-5081,L-tryptophan degradation VIII (to tryptophol)
+704,PWY-5082,L-methionine degradation III
+705,PWY-5083,NAD/NADH phosphorylation and dephosphorylation
+706,PWY-5084,2-oxoglutarate decarboxylation to succinyl-CoA
+707,PWY-5086,chlorophyll a biosynthesis I
+708,PWY-5087,L-glutamate degradation VI (to pyruvate)
+709,PWY-5088,L-glutamate degradation VIII (to propanoate)
+710,PWY-5094,naringenin glycoside biosynthesis
+711,PWY-5096,pyruvate fermentation to acetate and alanine
+712,PWY-5097,L-lysine biosynthesis VI
+713,PWY-5098,chlorophyll a degradation I
+714,PWY-5100,pyruvate fermentation to acetate and lactate II
+715,PWY-5101,L-isoleucine biosynthesis II
+716,PWY-5103,L-isoleucine biosynthesis III
+717,PWY-5104,L-isoleucine biosynthesis IV
+718,PWY-5105,hesperitin glycoside biosynthesis
+719,PWY-5107,phytol salvage pathway
+720,PWY-5108,L-isoleucine biosynthesis V
+721,PWY-5109,2-methylbutanoate biosynthesis
+722,PWY-5110,trigonelline biosynthesis
+723,PWY-5113,UDP-D-apiose biosynthesis (from UDP-D-glucuronate)
+724,PWY-5114,UDP-sugars interconversion
+725,PWY-5115,GDP-L-galactose biosynthesis
+726,PWY-5116,sakuranetin biosynthesis
+727,PWY-5118,ponciretin biosynthesis
+728,PWY-5119,acacetin biosynthesis
+729,PWY-5120,geranylgeranyl diphosphate biosynthesis
+730,PWY-5121,superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)
+731,PWY-5122,geranyl diphosphate biosynthesis
+732,PWY-5123,"trans, trans-farnesyl diphosphate biosynthesis"
+733,PWY-5125,anthocyanin biosynthesis (cyanidin 3-O-glucoside)
+734,PWY-5129,sphingolipid biosynthesis (plants)
+735,PWY-5130,2-oxobutanoate degradation I
+736,PWY-5132,humulone biosynthesis
+737,PWY-5133,cohumulone biosynthesis
+738,PWY-5134,bitter acids biosynthesis
+739,PWY-5135,xanthohumol biosynthesis
+740,PWY-5136,fatty acid _-oxidation II (peroxisome)
+741,PWY-5137,"fatty acid _-oxidation III (unsaturated, odd number)"
+742,PWY-5138,"unsaturated, even numbered fatty acid _-oxidation"
+743,PWY-5139,pelargonidin conjugates biosynthesis
+744,PWY-5140,cannabinoid biosynthesis
+745,PWY-5142,acyl-ACP thioesterase pathway
+746,PWY-5143,long-chain fatty acid activation
+747,PWY-5147,oleate biosynthesis I (plants)
+748,PWY-5148,acyl-CoA hydrolysis
+749,PWY-5151,L-tyrosine degradation II
+750,PWY-5152,leucodelphinidin biosynthesis
+751,PWY-5153,anthocyanin biosynthesis (delphinidin 3-O-glucoside)
+752,PWY-5154,L-arginine biosynthesis III (via N-acetyl-L-citrulline)
+753,PWY-5155,_-alanine biosynthesis III
+754,PWY-5156,superpathway of fatty acid biosynthesis II (plant)
+755,PWY-5159,trans-4-hydroxy-L-proline degradation II
+756,PWY-5160,rose anthocyanin biosynthesis I (via cyanidin 5-O-_-D-glucoside)
+757,PWY-5161,6'-deoxychalcone metabolism
+758,PWY-5162,2-oxopentenoate degradation
+759,PWY-5163,p-cumate degradation to 2-oxopent-4-enoate
+760,PWY-5165,4-toluenesulfonate degradation II
+761,PWY-5168,ferulate and sinapate biosynthesis
+762,PWY-5169,cyanurate degradation
+763,PWY-5170,melamine degradation
+764,PWY-5171,N-cyclopropylmelamine degradation
+765,PWY-5172,acetyl-CoA biosynthesis III (from citrate)
+766,PWY-5173,superpathway of acetyl-CoA biosynthesis
+767,PWY-5174,capsanthin and capsorubin biosynthesis
+768,PWY-5175,lactucaxanthin biosynthesis
+769,PWY-5176,coumarin biosynthesis (via 2-coumarate)
+770,PWY-5177,glutaryl-CoA degradation
+771,PWY-5178,toluene degradation IV (aerobic) (via catechol)
+772,PWY-5179,toluene degradation V (aerobic) (via toluene-cis-diol)
+773,PWY-5180,Toluene Degradation I (Aerobic) (via O-Cresol)
+774,PWY-5181,toluene degradation III (aerobic) (via p-cresol)
+775,PWY-5182,toluene degradation II (aerobic) (via 4-methylcatechol)
+776,PWY-5183,superpathway of aerobic toluene degradation
+777,PWY-5184,toluene degradation VI (anaerobic)
+778,PWY-5188,tetrapyrrole biosynthesis I (from glutamate)
+779,PWY-5189,tetrapyrrole biosynthesis II (from glycine)
+780,PWY-5194,siroheme biosynthesis
+781,PWY-5195,artemisinin biosynthesis
+782,PWY-5196,factor 430 biosynthesis
+783,PWY-5197,lactate biosynthesis (archaea)
+784,PWY-5198,factor 420 biosynthesis
+785,PWY-5199,factor 420 polyglutamylation
+786,PWY-5203,soybean saponin I biosynthesis
+787,PWY-5207,coenzyme B/coenzyme M regeneration
+788,PWY-5209,methyl-coenzyme M oxidation to CO2
+789,PWY-5247,methanogenesis from methylamine
+790,PWY-5248,methanogenesis from dimethylamine
+791,PWY-5250,methanogenesis from trimethylamine
+792,PWY-5254,methanofuran biosynthesis
+793,PWY-5257,superpathway of pentose and pentitol degradation
+794,PWY-5258,methanogenesis from dimethylsulfide
+795,PWY-5259,methanogenesis from methanethiol
+796,PWY-5260,methanogenesis from methylthiopropanoate
+797,PWY-5261,methanogenesis from tetramethylammonium
+798,PWY-5265,peptidoglycan biosynthesis II (staphylococci)
+799,PWY-5266,p-cymene degradation
+800,PWY-5267,glucosinolate breakdown
+801,PWY-5268,salvianin biosynthesis
+802,PWY-5269,cardiolipin biosynthesis II
+803,PWY-5270,morphine biosynthesis
+804,PWY-5271,phaseic acid biosynthesis
+805,PWY-5272,abscisic acid glucose ester metabolism
+806,PWY-5273,p-cumate degradation
+807,PWY-5274,sulfide oxidation II (sulfide dehydrogenase)
+808,PWY-5276,sulfite oxidation I (sulfite oxidoreductase)
+809,PWY-5277,thiosulfate disproportionation I (thiol-dependent)
+810,PWY-5278,sulfite oxidation III
+811,PWY-5279,sulfite oxidation II
+812,PWY-5280,L-lysine degradation IV
+813,PWY-5283,L-lysine degradation V
+814,PWY-5284,shisonin biosynthesis
+815,PWY-5285,sulfide oxidation III (sulfur dioxygenase)
+816,PWY-5286,anthocyanidin sophoroside metabolism
+817,PWY-5287,sanguinarine and macarpine biosynthesis
+818,PWY-5288,"astaxanthin biosynthesis (bacteria, fungi, algae)"
+819,PWY-5290,secologanin and strictosidine biosynthesis
+820,PWY-5291,canthaxanthin biosynthesis
+821,PWY-5292,vindoline and vinblastine biosynthesis
+822,PWY-5294,superpathway of sulfide oxidation (Acidithiobacillus ferrooxidans)
+823,PWY-5295,ternatin C5 biosynthesis
+824,PWY-5296,thiosulfate oxidation III (multienzyme complex)
+825,PWY-5297,siroheme amide biosynthesis
+826,PWY-5298,L-lysine degradation VI
+827,PWY-5301,ajmaline and sarpagine biosynthesis
+828,PWY-5302,sulfur disproportionation II (aerobic)
+829,PWY-5303,thiosulfate oxidation II (via tetrathionate)
+830,PWY-5304,superpathway of sulfur oxidation (Acidianus ambivalens)
+831,PWY-5305,bixin biosynthesis
+832,PWY-5306,superpathway of thiosulfate metabolism (Desulfovibrio sulfodismutans)
+833,PWY-5307,gentiodelphin biosynthesis
+834,PWY-5308,superpathway of sulfur metabolism (Desulfocapsa sulfoexigens)
+835,PWY-5310,superpathway of anthocyanin biosynthesis (from delphinidin 3-O-glucoside)
+836,PWY-5311,L-lysine degradation VII
+837,PWY-5312,superpathway of anthocyanin biosynthesis (from pelargonidin 3-O-glucoside)
+838,PWY-5313,superpathway of anthocyanin biosynthesis (from cyanidin and cyanidin 3-O-glucoside)
+839,PWY-5314,L-lysine degradation VIII
+840,PWY-5315,N-methyl-&Delta;1-pyrrolinium cation biosynthesis
+841,PWY-5316,nicotine biosynthesis
+842,PWY-5317,hyoscyamine and scopolamine biosynthesis
+843,PWY-5318,calystegine biosynthesis
+844,PWY-5319,coumarin metabolism (to melilotic acid)
+845,PWY-5320,kaempferol glycoside biosynthesis (Arabidopsis)
+846,PWY-5321,quercetin glycoside biosynthesis (Arabidopsis)
+847,PWY-5324,L-lysine degradation IX
+848,PWY-5326,sulfite oxidation IV
+849,PWY-5327,superpathway of L-lysine degradation
+850,PWY-5328,superpathway of L-methionine salvage and degradation
+851,PWY-5329,L-cysteine degradation III
+852,PWY-5331,taurine biosynthesis
+853,PWY-5332,sulfur reduction I
+854,PWY-5335,superpathway of sulfide oxidation (Starkeya novella)
+855,PWY-5336,carbon disulfide oxidation II (aerobic)
+856,PWY-5337,stachyose biosynthesis
+857,PWY-5338,galactosylcyclitol biosynthesis
+858,PWY-5339,chalcone 2'-O-glucoside biosynthesis
+859,PWY-5340,sulfate activation for sulfonation
+860,PWY-5342,ajugose biosynthesis I (galactinol-dependent)
+861,PWY-5343,ajugose biosynthesis II (galactinol-independent)
+862,PWY-5344,L-homocysteine biosynthesis
+863,PWY-5345,superpathway of L-methionine biosynthesis (by sulfhydrylation)
+864,PWY-5347,superpathway of L-methionine biosynthesis (transsulfuration)
+865,PWY-5348,kaempferol triglucoside biosynthesis
+866,PWY-5349,esculetin biosynthesis
+867,PWY-5350,thiosulfate disproportionation III (rhodanese)
+868,PWY-5352,thiosulfate disproportionation II (non thiol-dependent)
+869,PWY-5353,arachidonate biosynthesis I (lower eukaryotes)
+870,PWY-5355,nitroethane degradation
+871,PWY-5358,tetrathionate reduction I (to thiosulfate)
+872,PWY-5359,tetrathionate reductiuon II (to trithionate)
+873,PWY-5360,superpathway of tetrathionate reduction (Salmonella typhimurium)
+874,PWY-5361,(5Z)-icosenoate biosynthesis
+875,PWY-5362,sapienate biosynthesis
+876,PWY-5363,chrysin biosynthesis
+877,PWY-5364,sulfur reduction II (via polysulfide)
+878,PWY-5365,linear furanocoumarin biosynthesis
+879,PWY-5366,palmitoleate biosynthesis II (plants and bacteria)
+880,PWY-5367,petroselinate biosynthesis
+881,PWY-5368,dimorphecolate biosynthesis
+882,PWY-5370,carbon tetrachloride degradation I
+883,PWY-5371,chrysophanol biosynthesis
+884,PWY-5372,carbon tetrachloride degradation II
+885,PWY-5373,calendate biosynthesis
+886,PWY-5374,punicate biosynthesis
+887,PWY-5375,&alpha;-eleostearate biosynthesis
+888,PWY-5377,&alpha;-amyrin biosynthesis
+889,PWY-5379,B series fagopyritols biosynthesis
+890,PWY-5380,A series fagopyritols biosynthesis
+891,PWY-5381,pyridine nucleotide cycling (plants)
+892,PWY-5382,"hydrogen oxidation II (aerobic, NAD)"
+893,PWY-5384,sucrose degradation IV (sucrose phosphorylase)
+894,PWY-5386,methylglyoxal degradation I
+895,PWY-5388,N-glucosylnicotinate metabolism
+896,PWY-5389,3-methylthiopropanoate biosynthesis
+897,PWY-5390,rutin biosynthesis
+898,PWY-5391,syringetin biosynthesis
+899,PWY-5392,reductive TCA cycle II
+900,PWY-5393,raspberry ketone biosynthesis
+901,PWY-5394,betalamic acid biosynthesis
+902,PWY-5397,crocetin biosynthesis
+903,PWY-5398,crocetin esters biosynthesis
+904,PWY-5399,betacyanin biosynthesis
+905,PWY-5400,amaranthin biosynthesis
+906,PWY-5403,betaxanthin biosynthesis (via dopamine)
+907,PWY-5404,betaxanthin biosynthesis (via dopaxanthin)
+908,PWY-5405,superpathway of betalain biosynthesis
+909,PWY-5406,divinyl ether biosynthesis I
+910,PWY-5407,9-lipoxygenase and 9-allene oxide synthase pathway
+911,PWY-5408,9-lipoxygenase and 9-hydroperoxide lyase pathway
+912,PWY-5409,divinyl ether biosynthesis II
+913,PWY-5410,traumatin and (Z)-3-hexen-1-yl acetate biosynthesis
+914,PWY-5411,abietic acid biosynthesis
+915,PWY-5412,levopimaric acid biosynthesis
+916,PWY-5413,neoabietic acid biosynthesis
+917,PWY-5414,palustric acid biosynthesis
+918,PWY-5415,catechol degradation I (meta-cleavage pathway)
+919,PWY-5416,superpathway of diterpene resin acids biosynthesis
+920,PWY-5417,catechol degradation III (ortho-cleavage pathway)
+921,PWY-5418,phenol degradation I (aerobic)
+922,PWY-5419,catechol degradation to 2-oxopent-4-enoate II
+923,PWY-5420,catechol degradation II (meta-cleavage pathway)
+924,PWY-5421,dehydroabietic acid biosynthesis
+925,PWY-5422,isopimaric acid biosynthesis
+926,PWY-5423,oleoresin monoterpene volatiles biosynthesis
+927,PWY-5424,superpathway of oleoresin turpentine biosynthesis
+928,PWY-5425,oleoresin sesquiterpene volatiles biosynthesis
+929,PWY-5426,betaxanthin biosynthesis
+930,PWY-5427,naphthalene degradation (aerobic)
+931,PWY-5428,m-xylene degradation to m-toluate
+932,PWY-5429,p-xylene degradation to p-toluate
+933,PWY-5430,meta cleavage pathway of aromatic compounds
+934,PWY-5431,aromatic compounds degradation via _-ketoadipate
+935,PWY-5433,superpathway of lipoxygenase
+936,PWY-5434,"(3E)-4,8-dimethylnona-1,3,7-triene biosynthesis"
+937,PWY-5436,L-threonine degradation IV
+938,PWY-5437,L-threonine degradation I
+939,PWY-5439,betacyanin biosynthesis (via dopamine)
+940,PWY-5441,S-methyl-L-methionine cycle
+941,PWY-5443,aminopropanol phosphate biosynthesis I
+942,PWY-5450,benzene degradation
+943,PWY-5451,acetone degradation I (to methylglyoxal)
+944,PWY-5453,methylglyoxal degradation III
+945,PWY-5456,methylglyoxal degradation VII
+946,PWY-5458,methylglyoxal degradation V
+947,PWY-5459,methylglyoxal degradation IV
+948,PWY-5461,betanidin degradation
+949,PWY-5462,methylglyoxal degradation VIII
+950,PWY-5464,"superpathway of cytosolic glycolysis (plants), pyruvate dehydrogenase and TCA cycle"
+951,PWY-5466,matairesinol biosynthesis
+952,PWY-5467,gramine biosynthesis
+953,PWY-5468,lupanine biosynthesis
+954,PWY-5469,sesamin biosynthesis
+955,PWY-5470,palmatine biosynthesis
+956,PWY-5472,bisbenzylisoquinoline alkaloid biosynthesis
+957,PWY-5473,hydroxycinnamic acid serotonin amides biosynthesis
+958,PWY-5474,hydroxycinnamic acid tyramine amides biosynthesis
+959,PWY-5475,pentagalloylglucose biosynthesis
+960,PWY-5476,cornusiin E biosynthesis
+961,PWY-5477,gallotannin biosynthesis
+962,PWY-5478,superpathway of hydrolyzable tannin biosynthesis
+963,PWY-5479,podophyllotoxin and 6-methoxypodophyllotoxin biosynthesis
+964,PWY-5480,pyruvate fermentation to ethanol I
+965,PWY-5481,pyruvate fermentation to lactate
+966,PWY-5482,pyruvate fermentation to acetate II
+967,PWY-5483,pyruvate fermentation to acetate III
+968,PWY-5484,glycolysis II (from fructose 6-phosphate)
+969,PWY-5485,pyruvate fermentation to acetate IV
+970,PWY-5486,pyruvate fermentation to ethanol II
+971,PWY-5487,4-nitrophenol degradation I
+972,PWY-5488,4-nitrophenol degradation II
+973,PWY-5489,methyl parathion degradation
+974,PWY-5490,paraoxon degradation
+975,PWY-5491,diethylphosphate degradation
+976,PWY-5493,reductive monocarboxylic acid cycle
+977,PWY-5494,pyruvate fermentation to propanoate II (acrylate pathway)
+978,PWY-5497,purine nucleobases degradation II (anaerobic)
+979,PWY-5499,vitamin B6 degradation
+980,PWY-5505,L-glutamate and L-glutamine biosynthesis
+981,PWY-5506,methanol oxidation to formaldehyde IV
+982,PWY-5507,adenosylcobalamin biosynthesis I (early cobalt insertion)
+983,PWY-5509,"adenosylcobalamin biosynthesis from cobyrinate a,c-diamide I"
+984,PWY-5512,UDP-N-acetyl-D-galactosamine biosynthesis I
+985,PWY-5514,UDP-N-acetyl-D-galactosamine biosynthesis II
+986,PWY-5515,L-arabinose degradation II
+987,PWY-5516,xylose degradation II
+988,PWY-5517,L-arabinose degradation III
+989,PWY-5519,D-arabinose degradation III
+990,PWY-5521,L-ascorbate biosynthesis III
+991,PWY-5523,"5,6-dimethylbenzimidazole biosynthesis"
+992,PWY-5525,D-glucuronate degradation I
+993,PWY-5526,bacteriochlorophyll a biosynthesis
+994,PWY-5529,superpathway of bacteriochlorophyll a biosynthesis
+995,PWY-5530,sorbitol biosynthesis II
+996,PWY-5531,chlorophyllide a biosynthesis II (anaerobic)
+997,PWY-5532,adenosine nucleotides degradation IV
+998,PWY-5533,acetone degradation II (to acetoacetate)
+999,PWY-5534,propylene degradation
+1000,PWY-5535,acetate formation from acetyl-CoA II
+1001,PWY-5536,acetate formation from acetyl-CoA III (succinate)
+1002,PWY-5537,pyruvate fermentation to acetate V
+1003,PWY-5538,pyruvate fermentation to acetate VI
+1004,PWY-5600,pyruvate fermentation to acetate VII
+1005,PWY-561,superpathway of glyoxylate cycle and fatty acid degradation
+1006,PWY-5629,isopenicillin N biosynthesis
+1007,PWY-5630,penicillin K biosynthesis
+1008,PWY-5631,deacetylcephalosporin C biosynthesis
+1009,PWY-5632,cephalosporin C biosynthesis
+1010,PWY-5633,cephamycin C biosynthesis
+1011,PWY-5634,"superpathway of penicillin, cephalosporin and cephamycin biosynthesis"
+1012,PWY-5636,2-nitrophenol degradation
+1013,PWY-5637,nitrobenzene degradation I
+1014,PWY-5640,nitrobenzene degradation II
+1015,PWY-5641,2-nitrotoluene degradation
+1016,PWY-5642,"2,4-dinitrotoluene degradation"
+1017,PWY-5643,"2,6-dinitrotoluene degradation"
+1018,PWY-5644,4-nitrotoluene degradation II
+1019,PWY-5645,4-chloronitrobenzene degradation
+1020,PWY-5647,2-nitrobenzoate degradation I
+1021,PWY-5648,2-nitrobenzoate degradation II
+1022,PWY-5651,L-tryptophan degradation to 2-amino-3-carboxymuconate semialdehyde
+1023,PWY-5652,2-amino-3-carboxymuconate semialdehyde degradation to glutaryl-CoA
+1024,PWY-5653,NAD biosynthesis from 2-amino-3-carboxymuconate semialdehyde
+1025,PWY-5654,2-amino-3-carboxymuconate semialdehyde degradation to 2-oxopentenoate
+1026,PWY-5655,L-tryptophan degradation IX
+1027,PWY-5656,mannosylglycerate biosynthesis I
+1028,PWY-5658,mannosylglycerate biosynthesis II
+1029,PWY-5659,GDP-mannose biosynthesis
+1030,PWY-5660,taxol biosynthesis
+1031,PWY-5661,GDP-glucose biosynthesis
+1032,PWY-5662,glucosylglycerate biosynthesis I
+1033,PWY-5663,tetrahydrobiopterin biosynthesis I
+1034,PWY-5664,tetrahydrobiopterin biosynthesis II
+1035,PWY-5665,vanillin biosynthesis I
+1036,PWY-5666,steroidal glycoalkaloid biosynthesis
+1037,PWY-5667,CDP-diacylglycerol biosynthesis I
+1038,PWY-5668,cardiolipin biosynthesis I
+1039,PWY-5669,phosphatidylethanolamine biosynthesis I
+1040,PWY-5670,epoxysqualene biosynthesis
+1041,PWY-5672,ginsenosides biosynthesis
+1042,PWY-5674,nitrate reduction IV (dissimilatory)
+1043,PWY-5675,nitrate reduction V (assimilatory)
+1044,PWY-5676,acetyl-CoA fermentation to butanoate II
+1045,PWY-5677,succinate fermentation to butanoate
+1046,PWY-5679,clavulanate biosynthesis
+1047,PWY-5686,UMP biosynthesis
+1048,PWY-5690,TCA cycle II (plants and fungi)
+1049,PWY-5691,urate degradation to allantoin I
+1050,PWY-5692,allantoin degradation to glyoxylate II
+1051,PWY-5694,allantoin degradation to glyoxylate I
+1052,PWY-5695,urate biosynthesis/inosine 5'-phosphate degradation
+1053,PWY-5697,allantoin degradation to ureidoglycolate I (urea producing)
+1054,PWY-5698,allantoin degradation to ureidoglycolate II (ammonia producing)
+1055,PWY-5701,shikonin biosynthesis
+1056,PWY-5703,urea degradation I
+1057,PWY-5704,urea degradation II
+1058,PWY-5705,allantoin degradation to glyoxylate III
+1059,PWY-5706,alliin metabolism
+1060,PWY-5707,propanethial S-oxide biosynthesis
+1061,PWY-5708,ethiin metabolism
+1062,PWY-5710,capsaicin biosynthesis
+1063,PWY-5717,superpathway of formononetin derivative biosynthesis
+1064,PWY-5723,Rubisco shunt
+1065,PWY-5724,superpathway of atrazine degradation
+1066,PWY-5725,farnesene biosynthesis
+1067,PWY-5726,deethylsimazine degradation
+1068,PWY-5727,atrazine degradation II
+1069,PWY-5729,vestitol and sativan biosynthesis
+1070,PWY-5731,atrazine degradation III
+1071,PWY-5733,germacrene biosynthesis
+1072,PWY-5736,isopropylamine degradation
+1073,PWY-5737,(5R)-carbapenem carboxylate biosynthesis
+1074,PWY-5738,GDP-6-deoxy-D-talose biosynthesis
+1075,PWY-5739,GDP-D-perosamine biosynthesis
+1076,PWY-5740,GDP-L-colitose biosynthesis
+1077,PWY-5741,ethylmalonyl-CoA pathway
+1078,PWY-5742,L-arginine degradation IX (arginine:pyruvate transaminase pathway)
+1079,PWY-5743,3-hydroxypropanoate cycle
+1080,PWY-5744,glyoxylate assimilation
+1081,PWY-5747,2-methylcitrate cycle II
+1082,PWY-5748,&gamma;-coniciene and coniine biosynthesis
+1083,PWY-5749,itaconate degradation
+1084,PWY-5750,itaconate biosynthesis
+1085,PWY-5751,phenylethanol biosynthesis
+1086,PWY-5752,piperine biosynthesis
+1087,PWY-5754,4-hydroxybenzoate biosynthesis I (eukaryotes)
+1088,PWY-5755,4-hydroxybenzoate biosynthesis II (microbes)
+1089,PWY-5756,saponin biosynthesis II
+1090,PWY-5757,fosfomycin biosynthesis
+1091,PWY-5759,saponin biosynthesis III
+1092,PWY-5760,_-alanine biosynthesis IV
+1093,PWY-5765,"1,3,5-trimethoxybenzene biosynthesis"
+1094,PWY-5766,L-glutamate degradation X
+1095,PWY-5768,pyruvate fermentation to acetate VIII
+1096,PWY-5770,phenazine-1-carboxylate biosynthesis
+1097,PWY-5773,gossypol biosynthesis
+1098,PWY-5774,saponin biosynthesis IV
+1099,PWY-5775,rotenoid biosynthesis I
+1100,PWY-5776,2-hydroxyphenazine biosynthesis
+1101,PWY-5780,hypericin biosynthesis
+1102,PWY-5782,2-keto-L-gulonate biosynthesis
+1103,PWY-5783,octaprenyl diphosphate biosynthesis
+1104,PWY-5784,indole-3-acetate conjugate biosynthesis II
+1105,PWY-5785,"di-trans,poly-cis-undecaprenyl phosphate biosynthesis"
+1106,PWY-5787,oligomeric urushiol biosynthesis
+1107,PWY-5788,indole-3-acetate degradation V
+1108,PWY-5789,3-hydroxypropanoate/4-hydroxybutanate cycle
+1109,PWY-5793,maysin biosynthesis
+1110,PWY-5794,malonate degradation I (biotin-independent)
+1111,PWY-5795,juglone biosynthesis
+1112,PWY-5796,malonate decarboxylase activation
+1113,PWY-5797,indole-3-acetate degradation VI
+1114,PWY-5800,xylan biosynthesis
+1115,PWY-5801,lawsone biosynthesis
+1116,PWY-5802,alizarin biosynthesis
+1117,PWY-5805,nonaprenyl diphosphate biosynthesis I
+1118,PWY-5806,all-trans-decaprenyl diphosphate biosynthesis
+1119,PWY-5807,heptaprenyl diphosphate biosynthesis
+1120,PWY-5808,hyperforin and adhyperforin biosynthesis
+1121,PWY-5811,indole-3-acetate degradation VII
+1122,PWY-5813,bornyl diphosphate biosynthesis
+1123,PWY-5815,rubber biosynthesis
+1124,PWY-5816,all trans undecaprenyl diphosphate biosynthesis
+1125,PWY-5817,dodecaprenyl diphosphate biosynthesis
+1126,PWY-5818,validamycin A biosynthesis
+1127,PWY-581,indole-3-acetate biosynthesis II
+1128,PWY-5821,dalcochinin biosynthesis
+1129,PWY-5822,trichloroethylene degradation
+1130,PWY-5823,superpathway of CDP-glucose-derived O-antigen building blocks biosynthesis
+1131,PWY-5825,dalpatein and dalnigrein biosynthesis
+1132,PWY-5826,hypoglycin biosynthesis
+1133,PWY-5827,heliocides biosynthesis
+1134,PWY-5828,lacinilene C biosynthesis
+1135,PWY-5829,geraniol and geranial biosynthesis
+1136,PWY-5830,CDP-ascarylose biosynthesis
+1137,PWY-5831,CDP-abequose biosynthesis
+1138,PWY-5832,CDP-paratose biosynthesis
+1139,PWY-5833,"CDP-4-dehydro-3,6-dideoxy-D-glucose biosynthesis"
+1140,PWY-5834,CDP-tyvelose biosynthesis
+1141,PWY-5835,geranyl acetate biosynthesis
+1142,PWY-5837,"1,4-dihydroxy-2-naphthoate biosynthesis I"
+1143,PWY-5838,superpathway of menaquinol-8 biosynthesis I
+1144,PWY-5839,menaquinol-7 biosynthesis
+1145,PWY-5840,superpathway of menaquinol-7 biosynthesis
+1146,PWY-5843,cocaine biosynthesis
+1147,PWY-5844,menaquinol-9 biosynthesis
+1148,PWY-5845,superpathway of menaquinol-9 biosynthesis
+1149,PWY-5846,colchicine biosynthesis
+1150,PWY-5848,cinchona alkaloids biosynthesis
+1151,PWY-5849,menaquinol-6 biosynthesis
+1152,PWY-5850,superpathway of menaquinol-6 biosynthesis I
+1153,PWY-5851,demethylmenaquinol-9 biosynthesis
+1154,PWY-5852,demethylmenaquinol-8 biosynthesis I
+1155,PWY-5853,demethylmenaquinol-6 biosynthesis I
+1156,PWY-5855,ubiquinol-7 biosynthesis (prokaryotic)
+1157,PWY-5856,ubiquinol-9 biosynthesis (prokaryotic)
+1158,PWY-5857,ubiquinol-10 biosynthesis (prokaryotic)
+1159,PWY-5859,eugenol and isoeugenol biosynthesis
+1160,PWY-5860,superpathway of demethylmenaquinol-6 biosynthesis I
+1161,PWY-5861,superpathway of demethylmenaquinol-8 biosynthesis
+1162,PWY-5862,superpathway of demethylmenaquinol-9 biosynthesis
+1163,PWY-5863,superpathway of phylloquinol biosynthesis
+1164,PWY-5864,superpathway of plastoquinol biosynthesis
+1165,PWY-5867,t-anethole biosynthesis
+1166,PWY-5870,ubiquinol-8 biosynthesis (eukaryotic)
+1167,PWY-5871,ubiquinol-9 biosynthesis (eukaryotic)
+1168,PWY-5872,ubiquinol-10 biosynthesis (eukaryotic)
+1169,PWY-5873,ubiquinol-7 biosynthesis (eukaryotic)
+1170,PWY-5874,heme degradation
+1171,PWY-5875,staphyloxanthin biosynthesis
+1172,PWY-5876,magnoflorine biosynthesis
+1173,PWY-5877,beta-carboline biosynthesis
+1174,PWY-5882,epoxypseudoisoeugenol-2-methylbutanoate biosynthesis
+1175,PWY-5883,ephedrine biosynthesis
+1176,PWY-5884,wax esters biosynthesis I
+1177,PWY-5885,wax esters biosynthesis II
+1178,PWY-5886,4-hydroxyphenylpyruvate biosynthesis
+1179,PWY-5887,albaflavenone biosynthesis
+1180,PWY-5888,rhodoquinone-10 biosynthesis
+1181,PWY-5889,rhodoquinone-9 biosynthesis
+1182,PWY-5890,menaquinol-10 biosynthesis
+1183,PWY-5891,menaquinol-11 biosynthesis
+1184,PWY-5892,menaquinol-12 biosynthesis
+1185,PWY-5893,tridecaprenyl diphosphate biosynthesis
+1186,PWY-5895,menaquinol-13 biosynthesis
+1187,PWY-5896,superpathway of menaquinol-10 biosynthesis
+1188,PWY-5897,superpathway of menaquinol-11 biosynthesis
+1189,PWY-5898,superpathway of menaquinol-12 biosynthesis
+1190,PWY-5899,superpathway of menaquinol-13 biosynthesis
+1191,PWY-5901,"2,3-dihydroxybenzoate biosynthesis"
+1192,PWY-5903,bacillibactin biosynthesis
+1193,PWY-5905,hypusine biosynthesis
+1194,PWY-5907,homospermidine biosynthesis
+1195,PWY-5910,superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)
+1196,PWY-5912,2'-deoxymugineic acid phytosiderophore biosynthesis
+1197,PWY-5913,TCA cycle VI (obligate autotrophs)
+1198,PWY-5915,phycoerythrobilin biosynthesis I
+1199,PWY-5917,phycocyanobilin biosynthesis
+1200,PWY-5918,superpathay of heme biosynthesis from glutamate
+1201,PWY-5920,superpathway of heme biosynthesis from glycine
+1202,PWY-5921,glutaminyl-tRNAgln biosynthesis via transamidation
+1203,PWY-5922,(4R)-carveol and (4R)-dihydrocarveol degradation
+1204,PWY-5923,limonene degradation I (D-limonene)
+1205,PWY-5924,limonene degradation II (L-limonene)
+1206,PWY-5925,hydroxylated mugineic acid phytosiderophore biosynthesis
+1207,PWY-5926,afrormosin conjugates interconversion
+1208,PWY-5927,(4S)-carveol and (4S)-dihydrocarveol degradation
+1209,PWY-5928,(4R)-carvone biosynthesis
+1210,PWY-5929,puromycin biosynthesis
+1211,PWY-5930,terpentecin biosynthesis
+1212,PWY-5934,iron reduction and absorption
+1213,PWY-5935,tuberculosinol biosynthesis
+1214,PWY-5936,xyloglucan biosynthesis
+1215,PWY-5938,(R)-acetoin biosynthesis I
+1216,PWY-5939,(R)-acetoin biosynthesis II
+1217,PWY-5940,streptomycin biosynthesis
+1218,PWY-5941,glycogen degradation II (eukaryotic)
+1219,PWY-5942,trans-lycopene biosynthesis I (bacteria)
+1220,PWY-5943,_-carotene biosynthesis
+1221,PWY-5944,zeaxanthin biosynthesis
+1222,PWY-5945,"zeaxanthin, antheraxanthin and violaxanthin interconversion"
+1223,PWY-5946,&delta;-carotene biosynthesis
+1224,PWY-5947,lutein biosynthesis
+1225,PWY-5950,geosmin biosynthesis
+1226,PWY-5951,"(R,R)-butanediol biosynthesis"
+1227,PWY-5954,"(1'S,5'S)-averufin biosynthesis"
+1228,PWY-5955,versicolorin B biosynthesis
+1229,PWY-5956,sterigmatocystin biosynthesis
+1230,PWY-5957,L-nicotianamine biosynthesis
+1231,PWY-5958,acridone alkaloid biosynthesis
+1232,PWY-5959,aflatoxins B1 and G1 biosynthesis
+1233,PWY-5960,aflatoxins B2 and G2 biosynthesis
+1234,PWY-5961,superpathway of aflatoxin biosynthesis
+1235,PWY-5963,thio-molybdenum cofactor biosynthesis
+1236,PWY-5964,guanylyl molybdenum cofactor biosynthesis
+1237,PWY-5965,fatty acid biosynthesis initiation III
+1238,PWY-5966,fatty acid biosynthesis initiation II
+1239,PWY-5967,lupinate biosynthesis
+1240,PWY-5968,cinnamate esters biosynthesis
+1241,PWY-5970,fatty acids biosynthesis (yeast)
+1242,PWY-5971,palmitate biosynthesis II (bacteria and plants)
+1243,PWY-5972,stearate biosynthesis I (animals and fungi)
+1244,PWY-5973,cis-vaccenate biosynthesis
+1245,PWY-5975,furaneol biosynthesis
+1246,PWY-5976,dhurrin degradation
+1247,PWY-5978,kanosamine biosynthesis I
+1248,PWY-5979,3-amino-5-hydroxybenzoate biosynthesis
+1249,PWY-5980,xylogalacturonan biosynthesis
+1250,PWY-5981,CDP-diacylglycerol biosynthesis III
+1251,PWY-5982,sulfoacetaldehyde degradation II
+1252,PWY-5983,trehalose biosynthesis VI
+1253,PWY-5984,rifamycin B biosynthesis
+1254,PWY-5985,trehalose biosynthesis VII
+1255,PWY-5987,sorgoleone biosynthesis
+1256,PWY-5989,stearate biosynthesis II (bacteria and plants)
+1257,PWY-5990,lotaustralin biosynthesis
+1258,PWY-5991,superpathway of linamarin and lotaustralin biosynthesis
+1259,PWY-5992,thalianol and derivatives biosynthesis
+1260,PWY-5993,superpathway of rifamycin B biosynthesis
+1261,PWY-5994,palmitate biosynthesis I (animals and fungi)
+1262,PWY-5995,linoleate biosynthesis I (plants)
+1263,PWY-5996,oleate biosynthesis II (animals and fungi)
+1264,PWY-5997,&alpha;-linolenate biosynthesis I (plants and red algae)
+1265,PWY-5998,&gamma;-linolenate biosynthesis I (plants)
+1266,PWY-5,canavanine biosynthesis
+1267,PWY5F9-12,biphenyl degradation
+1268,PWY5F9-3233,phthalate degradation
+1269,PWY-6000,&gamma;-linolenate biosynthesis II (animals)
+1270,PWY-6001,linoleate biosynthesis II (animals)
+1271,PWY-6002,lotaustralin degradation
+1272,PWY-6003,gramicidin S biosynthesis
+1273,PWY-6004,glycine betaine biosynthesis V (from glycine)
+1274,PWY-6005,marneral biosynthesis
+1275,PWY-6007,arabidiol biosynthesis
+1276,PWY-6008,baruol biosynthesis
+1277,PWY-6010,apigenin glycosides biosynthesis
+1278,PWY-6011,amygdalin and prunasin degradation
+1279,PWY-6012-1,acyl carrier protein metabolism II (mammalian)
+1280,PWY-6012,acyl carrier protein metabolism I
+1281,PWY-6013,crepenynate biosynthesis
+1282,PWY-6014,vernolate biosynthesis I
+1283,PWY-6015,vitexin and derivatives biosynthesis
+1284,PWY-6019,pseudouridine degradation
+1285,PWY-601,glucosinolate biosynthesis from tryptophan
+1286,PWY-6021,nitrilotriacetate degradation
+1287,PWY-6024,isovitexin and isovitexin glycosides biosynthesis
+1288,PWY-6027,capsiconiate biosynthesis
+1289,PWY-6028,acetoin degradation
+1290,PWY-6029,"2,3-trans-flavanols biosynthesis"
+1291,PWY-6030,serotonin and melatonin biosynthesis
+1292,PWY-6032,cardenolide biosynthesis
+1293,PWY-6035,"2,3-cis-flavanols biosynthesis"
+1294,PWY-6036,cardenolide glucosides biosynthesis
+1295,PWY-6038,citrate degradation
+1296,PWY-6039,chlorogenic acid biosynthesis I
+1297,PWY-6040,chlorogenic acid biosynthesis II
+1298,PWY-6041,4-sulfocatechol degradation
+1299,PWY-6043,ethanedisulfonate degradation
+1300,PWY-6044,methanesulfonate degradation
+1301,PWY-6045,methylthiopropanonate degradation II (demethylation)
+1302,PWY-6046,dimethylsulfoniopropanoate degradation I (cleavage)
+1303,PWY-6047,dimethyl sulfide degradation I
+1304,PWY-6048,methylthiopropanoate degradation I (cleavage)
+1305,PWY-6049,superpathway of dimethylsulfoniopropanoate degradation
+1306,PWY-6050,dimethyl sulfoxide degradation
+1307,PWY-6051,"2,4,6-trinitrotoluene degradation"
+1308,PWY-6052,dimethylsulfoniopropanoate degradation III (demethylation)
+1309,PWY-6053,dimethylsulfoniopropanoate biosynthesis III (algae)
+1310,PWY-6054,dimethylsulfoniopropanoate biosynthesis I (Wollastonia)
+1311,PWY-6055,dimethylsulfoniopropanoate biosynthesis II (Spartina)
+1312,PWY-6056,dimethylsulfoniopropanoate degradation II (cleavage)
+1313,PWY-6057,dimethyl sulfide degradation III (oxidation)
+1314,PWY-6058,dimethyl sulfone degradation
+1315,PWY-6059,dimethyl sulfide degradation II (oxidation)
+1316,PWY-6060,malonate degradation II (biotin-dependent)
+1317,PWY-6061,"bile acid biosynthesis, neutral pathway"
+1318,PWY-6064,methylquercetin biosynthesis
+1319,PWY-6068,indican biosynthesis
+1320,PWY-6069,indigo biosynthesis
+1321,PWY-6071,Superpathway of Phenylethylamine Degradation
+1322,PWY-6072,superpathway of dimethylsulfone degradation
+1323,PWY-6073,alginate biosynthesis I (algal)
+1324,PWY-6074,zymosterol biosynthesis
+1325,PWY-6075,ergosterol biosynthesis I
+1326,PWY-6076,vitamin D3 biosynthesis
+1327,PWY-6077,anthranilate degradation II (aerobic)
+1328,PWY-6079,anthranilate degradation I (aerobic)
+1329,PWY-6080,4-ethylphenol degradation (anaerobic)
+1330,PWY-6081,"1,3-dichlorobenzene degradation"
+1331,PWY-6082,alginate biosynthesis II (bacterial)
+1332,PWY-6083,chlorobenzene degradation
+1333,PWY-6084,"3,5-dichlorocatechol degradation"
+1334,PWY-6085,"2,4-dichlorophenoxyacetate  degradation"
+1335,PWY-6086,4-chloro-2-methylphenoxyacetate degradation
+1336,PWY-6087,4-chlorocatechol degradation
+1337,PWY-6088,3-chlorobenzoate degradation I (via chlorocatechol)
+1338,PWY-6089,3-chlorocatechol degradation I (ortho)
+1339,PWY-6090,"1,2-dichlorobenzene degradation"
+1340,PWY-6091,"1,2,4-trichlorobenzene degradation"
+1341,PWY-6093,"4,5-dichlorocatechol degradation"
+1342,PWY-6094,"3,4,6-trichlorocatechol degradation"
+1343,PWY-6095,"dammara-20,24-diene biosynthesis"
+1344,PWY-6098,diploterol and cycloartenol biosynthesis
+1345,PWY-6099,"1,2,4,5-tetrachlorobenzene degradation"
+1346,PWY-6100,L-carnitine biosynthesis
+1347,PWY-6102,5-chloro-3-methyl-catechol degradation
+1348,PWY-6103,3-chlorotoluene degradation I
+1349,PWY-6104,3-chlorotoluene degradation II
+1350,PWY-6105,botryococcenes and methylated squalene biosynthesis
+1351,PWY-6107,chlorosalicylate degradation
+1352,PWY-6109,mangrove triterpenoid biosynthesis
+1353,PWY-6111,mitochondrial L-carnitine shuttle
+1354,PWY-6113,superpathway of mycolate biosynthesis
+1355,PWY-6115,"avenacin biosynthesis, initial reactions"
+1356,PWY-6116,mannosylfructose biosynthesis
+1357,PWY-6117,spermine and spermidine degradation I
+1358,PWY-6118,glycerol-3-phosphate shuttle
+1359,PWY-6120,L-tyrosine biosynthesis III
+1360,PWY-6121,5-aminoimidazole ribonucleotide biosynthesis I
+1361,PWY-6122,5-aminoimidazole ribonucleotide biosynthesis II
+1362,PWY-6123,inosine-5'-phosphate biosynthesis I
+1363,PWY-6124,inosine-5'-phosphate biosynthesis II
+1364,PWY-6125,superpathway of guanosine nucleotides de novo biosynthesis II
+1365,PWY-6126,superpathway of adenosine nucleotides de novo biosynthesis II
+1366,PWY-6128,cis-calamenene related sesquiterpenoids biosynthesis
+1367,PWY-6129,dolichol and dolichyl phosphate biosynthesis
+1368,PWY-6130,glycerol degradation III
+1369,PWY-6131,glycerol degradation II
+1370,PWY-6132,lanosterol biosynthesis
+1371,PWY-6133,(S)-reticuline biosynthesis II
+1372,PWY-6134,L-tyrosine biosynthesis IV
+1373,PWY-6138,CMP-N-acetylneuraminate biosynthesis I (eukaryotes)
+1374,PWY-6139,CMP-N-acetylneuraminate biosynthesis II (bacteria)
+1375,PWY-6140,CMP-2-keto-3-deoxy-D-glycero-D-galacto-nononate biosynthesis
+1376,PWY-6141,archaetidylserine and archaetidylethanolamine biosynthesis
+1377,PWY-6142,gluconeogenesis II (Methanobacterium thermoautotrophicum)
+1378,PWY-6143,CMP-pseudaminate biosynthesis
+1379,PWY-6144,CMP-N-glycoloylneuraminate biosynthesis
+1380,PWY-6145,superpathway of sialic acids and CMP-sialic acids biosynthesis
+1381,PWY-6146,Methanobacterium thermoautotrophicum biosynthetic metabolism
+1382,PWY-6147,6-hydroxymethyl-dihydropterin diphosphate biosynthesis I
+1383,PWY-6148,tetrahydromethanopterin biosynthesis
+1384,PWY-6151,S-adenosyl-L-methionine cycle I
+1385,PWY-6153,autoinducer AI-2 biosynthesis I
+1386,PWY-6154,autoinducer AI-2 biosynthesis II (Vibrio)
+1387,PWY-6157,autoinducer AI-1 biosynthesis
+1388,PWY-6158,creatine-phosphate biosynthesis
+1389,PWY-6160,3-dehydroquinate biosynthesis II (archaea)
+1390,PWY-6163,chorismate biosynthesis from 3-dehydroquinate
+1391,PWY-6164,3-dehydroquinate biosynthesis I
+1392,PWY-6165,chorismate biosynthesis II (archaea)
+1393,PWY-6167,flavin biosynthesis II (archaea)
+1394,PWY-6168,flavin biosynthesis III (fungi)
+1395,PWY-6173,histamine biosynthesis
+1396,PWY-6174,mevalonate pathway II (archaea)
+1397,PWY-6176,superpathway of Allium flavor precursors
+1398,PWY-6178,"2,4,6-trichlorophenol degradation"
+1399,PWY-6181,histamine degradation
+1400,PWY-6182,Superpathway of Salicylate Degradation
+1401,PWY-6183,salicylate degradation I
+1402,PWY-6184,methylsalicylate degradation
+1403,PWY-6185,4-Methylcatechol Degradation (Ortho Cleavage)
+1404,PWY-6190,"2,4-dichlorotoluene degradation"
+1405,PWY-6191,"2,5-dichlorotoluene degradation"
+1406,PWY-6192,"3,4-dichlorotoluene degradation"
+1407,PWY-6193,3-chlorocatechol degradation II (ortho)
+1408,PWY-6196,D-serine metabolism
+1409,PWY-6197,chlorinated phenols degradation
+1410,PWY-6199,quercetin sulfate biosynthesis
+1411,PWY-6200,"2,4,5-trichlorophenoxyacetate degradation"
+1412,PWY-6210,2-aminophenol degradation
+1413,PWY-6214,3-chlorocatechol degradation III (meta pathway)
+1414,PWY-6215,4-chlorobenzoate degradation
+1415,PWY-6216,3-chlorobenzoate degradation II (via protocatechuate)
+1416,PWY-6217,"3,4-dichlorobenzoate degradation"
+1417,PWY-6219,indole-3-acetyl-amide conjugate biosynthesis
+1418,PWY-621,sucrose degradation III (sucrose invertase)
+1419,PWY-6220,jasmonoyl-amino acid conjugates biosynthesis I
+1420,PWY-6221,2-chlorobenzoate degradation
+1421,PWY-6223,gentisate degradation I
+1422,PWY-6224,salicylate degradation II
+1423,PWY-6228,3-chlorobenzoate degradation III (via gentisate)
+1424,PWY-622,starch biosynthesis
+1425,PWY-6232,chrysoeriol biosynthesis
+1426,PWY-6233,jasmonoyl-amino acid conjugates biosynthesis II
+1427,PWY-6234,superpathway of jasmonoyl-amino acid conjugates biosynthesis
+1428,PWY-6239,luteolin glycosides biosynthesis
+1429,PWY-6241,thyroid hormone biosynthesis
+1430,PWY-6243,bergamotene biosynthesis I
+1431,PWY-6244,bergamotene biosynthesis II
+1432,PWY-6254,santalene biosynthesis I
+1433,PWY-6257,curcumene biosynthesis
+1434,PWY-6258,patchoulol biosynthesis
+1435,PWY-6260,thyroid hormone metabolism I (via deiodination)
+1436,PWY-6261,thyroid hormone metabolism II (via conjugation and/or degradation)
+1437,PWY-6262,demethylmenaquinol-8 biosynthesis II
+1438,PWY-6263,superpathway of menaquinol-8 biosynthesis II
+1439,PWY-6265,zerumbone biosynthesis
+1440,PWY-6266,superpathway of flavones and derivatives biosynthesis
+1441,PWY-6268,adenosylcobalamin salvage from cobalamin
+1442,PWY-6269,adenosylcobalamin salvage from cobinamide II
+1443,PWY-6270,isoprene biosynthesis I
+1444,PWY-6271,eudesmol biosynthesis
+1445,PWY-6273,phosphatidylethanolamine biosynthesis III
+1446,PWY-6275,_-caryophyllene biosynthesis
+1447,PWY-6277,superpathway of 5-aminoimidazole ribonucleotide biosynthesis
+1448,PWY-6278,botrydial biosynthesis
+1449,PWY-6279,myxol-2' fucoside biosynthesis
+1450,PWY-6280,synechoxanthin biosynthesis
+1451,PWY-6281,L-selenocysteine biosynthesis II (archaea and eukaryotes)
+1452,PWY-6282,palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)
+1453,PWY-6284,superpathway of unsaturated fatty acids biosynthesis (E. coli)
+1454,PWY-6285,superpathway of fatty acids biosynthesis (E. coli)
+1455,PWY-6286,spheroidene and spheroidenone biosynthesis
+1456,PWY-6287,neurosporene biosynthesis
+1457,PWY-6288,zeaxanthin-_-D-diglucoside biosynthesis
+1458,PWY-6289,petrobactin biosynthesis
+1459,PWY-6290,_-cubebene biosynthesis
+1460,PWY-6291,valencene and 7-epi-&alpha;-selinene biosynthesis
+1461,PWY-6292,superpathway of L-cysteine biosynthesis (mammalian)
+1462,PWY-6293,L-cysteine biosynthesis IV (fungi)
+1463,PWY-6294,selinene biosynthesis
+1464,PWY-6297,tuberonate glucoside biosynthesis
+1465,PWY-6302,dihydroconiferyl alcohol biosynthesis
+1466,PWY-6303,methyl indole-3-acetate interconversion
+1467,PWY-6304,casbene biosynthesis
+1468,PWY-6305,putrescine biosynthesis IV
+1469,PWY-6307,"L-tryptophan degradation X (mammalian, via tryptamine)"
+1470,PWY-6308,L-cysteine biosynthesis II (tRNA-dependent)
+1471,PWY-6309,"L-tryptophan degradation XI (mammalian, via kynurenine)"
+1472,PWY-6310,aloesone biosynthesis II
+1473,PWY-6312,barbaloin biosynthesis
+1474,PWY-6313,serotonin degradation
+1475,PWY-6314,plumbagin biosynthesis
+1476,PWY-6316,aromatic polyketides biosynthesis
+1477,PWY-6317,galactose degradation I (Leloir pathway)
+1478,PWY-6318,"L-phenylalanine degradation IV (mammalian, via side chain)"
+1479,PWY-6320,phaselate biosynthesis
+1480,PWY-6321,homotaurine degradation
+1481,PWY-6322,phosphinothricin tripeptide biosynthesis
+1482,PWY-6323,benzoylanthranilate biosynthesis
+1483,PWY-6324,rebeccamycin biosynthesis
+1484,PWY-6325,echinatin biosynthesis
+1485,PWY-6326,camptothecin biosynthesis
+1486,PWY-6327,tetrathionate oxidation
+1487,PWY-6328,L-lysine degradation X
+1488,PWY-6330,acetaldehyde biosynthesis II
+1489,PWY-6332,coumestrol biosynthesis
+1490,PWY-6333,acetaldehyde biosynthesis I
+1491,PWY-6334,L-dopa degradation
+1492,PWY-6336,protocatechuate degradation III (para-cleavage pathway)
+1493,PWY-6337,dehydroscoulerine biosynthesis
+1494,PWY-6338,superpathway of vanillin and vanillate degradation
+1495,PWY-6339,syringate degradation
+1496,PWY-6340,"5,5'-dehydrodivanillate degradation"
+1497,PWY-6341,guaiacylglycerol-_-guaiacyl ether degradation
+1498,PWY-6342,noradrenaline and adrenaline degradation
+1499,PWY-6343,ferulate degradation
+1500,PWY-6344,L-ornithine degradation II (Stickland reaction)
+1501,PWY-6345,K-252 biosynthesis
+1502,PWY-6346,staurosporine biosynthesis
+1503,PWY-6348,phosphate acquisition
+1504,PWY-6349,CDP-archaeol biosynthesis
+1505,PWY-6350,archaetidylinositol biosynthesis
+1506,PWY-6351,"D-myo-inositol (1,4,5)-trisphosphate biosynthesis"
+1507,PWY-6352,3-phosphoinositide biosynthesis
+1508,PWY-6353,purine nucleotides degradation II (aerobic)
+1509,PWY-6358,"superpathway of D-myo-inositol (1,4,5)-trisphosphate metabolism"
+1510,PWY-6361,"1D-myo-inositol hexakisphosphate biosynthesis I  (from Ins(1,4,5)P3)"
+1511,PWY-6362,1D-myo-inositol hexakisphosphate biosynthesis II (mammalian)
+1512,PWY-6363,"D-myo-inositol (1,4,5)-trisphosphate degradation"
+1513,PWY-6364,"D-myo-inositol (1,3,4)-trisphosphate biosynthesis"
+1514,PWY-6365,"D-myo-inositol (3,4,5,6)-tetrakisphosphate biosynthesis"
+1515,PWY-6366,"D-myo-inositol (1,4,5,6)-tetrakisphosphate biosynthesis"
+1516,PWY-6367,D-myo-inositol-5-phosphate metabolism
+1517,PWY-6368,3-phosphoinositide degradation
+1518,PWY-6369,inositol pyrophosphates biosynthesis
+1519,PWY-6370,ascorbate recycling (cytosolic)
+1520,PWY-6371,superpathway of inositol phosphate compounds
+1521,PWY-6372,1D-myo-inositol hexakisphosphate biosynthesis IV (Dictyostelium)
+1522,PWY-6373,acrylate degradation
+1523,PWY-6374,vibriobactin biosynthesis
+1524,PWY-6375,desferrioxamine E biosynthesis
+1525,PWY-6376,desferrioxamine B biosynthesis
+1526,PWY-6377,&alpha;-tocopherol degradation
+1527,PWY-6378,putrebactin biosynthesis
+1528,PWY-6379,alcaligin biosynthesis
+1529,PWY-6381,bisucaberin biosynthesis
+1530,PWY-6383,"mono-trans, poly-cis decaprenyl phosphate biosynthesis"
+1531,PWY-6385,peptidoglycan biosynthesis III (mycobacteria)
+1532,PWY-6386,UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)
+1533,PWY-6387,UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)
+1534,PWY-6388,"(S,S)-butanediol degradation"
+1535,PWY-6389,(S)-acetoin biosynthesis
+1536,PWY-6390,"(S,S)-butanediol biosynthesis"
+1537,PWY-6391,meso-butanediol biosynthesis I
+1538,PWY-6392,meso-butanediol biosynthesis II
+1539,PWY-6395,superpathway of seleno-compound metabolism
+1540,PWY-6396,"superpathway of 2,3-butanediol biosynthesis"
+1541,PWY-6397,mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+1542,PWY-6398,melatonin degradation I
+1543,PWY-6399,melatonin degradation II
+1544,PWY-63,UDP-L-arabinose biosynthesis I (from UDP-xylose)
+1545,PWY-6400,melatonin degradation III
+1546,PWY-6401,hispidol and hispidol 4'-O-_-D-glucoside biosynthesis
+1547,PWY-6402,superpathway of melatonin degradation
+1548,PWY-6403,carrageenan biosynthesis
+1549,PWY-6404,superpathway of mycolyl-arabinogalactan-peptidoglycan complex biosynthesis
+1550,PWY-6405,Rapoport-Luebering glycolytic shunt
+1551,PWY-6406,salicylate biosynthesis I
+1552,PWY-6407,yersiniabactin biosynthesis
+1553,PWY-6408,pyochelin biosynthesis
+1554,PWY-6409,pyoverdine I biosynthesis
+1555,PWY-6411,ginsenoside degradation I
+1556,PWY-6412,ginsenoside degradation II
+1557,PWY-6413,ginsenoside degradation III
+1558,PWY-6415,L-ascorbate biosynthesis V
+1559,PWY-6416,quinate degradation II
+1560,PWY-6418,4-hydroxycoumarin and dicoumarol biosynthesis
+1561,PWY-6419,shikimate degradation II
+1562,PWY-641,proanthocyanidin biosynthesis from flavanols
+1563,PWY-6420,pyrroloquinoline quinone biosynthesis
+1564,PWY-6421,arsenate detoxification III (mycothiol)
+1565,PWY-6422,D-arginine degradation
+1566,PWY-6423,hemoglobin degradation
+1567,PWY-6425,rotenoid biosynthesis II
+1568,PWY-6426,uracil degradation II (oxidative)
+1569,PWY-6427,rot-2'-enonate biosynthesis
+1570,PWY-6430,thymine degradation
+1571,PWY-6431,4-hydroxybenzoate biosynthesis IV
+1572,PWY-6432,curcuminoid biosynthesis
+1573,PWY-6433,hydroxylated fatty acid biosynthesis (plants)
+1574,PWY-6435,4-hydroxybenzoate biosynthesis V
+1575,PWY-6436,perillyl aldehyde biosynthesis
+1576,PWY-6437,fenchol biosynthesis I
+1577,PWY-6438,phenylphenalenone biosynthesis
+1578,PWY-6440,spermine and spermidine degradation II
+1579,PWY-6441,spermine and spermidine degradation III
+1580,PWY-6442,spermidine hydroxycinnamic acid conjugates biosynthesis
+1581,PWY-6443,"benzoate biosynthesis I (CoA-dependent, _-oxidative)"
+1582,PWY-6444,"benzoate biosynthesis II (CoA-independent, non-_-oxidative)"
+1583,PWY-6445,fenchol biosynthesis II
+1584,PWY-6446,"benzoate biosynthesis III (CoA-dependent, non-_-oxidative)"
+1585,PWY-6447,trichome monoterpenes biosynthesis
+1586,PWY-6448,hordatine biosynthesis
+1587,PWY-6449,fenchone biosynthesis
+1588,PWY-6451,3-carene biosynthesis
+1589,PWY-6453,stigma estolide biosynthesis
+1590,PWY-6454,vancomycin resistance I
+1591,PWY-6455,vancomycin resistance II
+1592,PWY-6456,serinol biosynthesis
+1593,PWY-6457,trans-cinnamoyl-CoA biosynthesis
+1594,PWY-6458,benzoyl-CoA biosynthesis
+1595,PWY-6459,peptidoglycan cross-bridge biosynthesis I (S. aureus)
+1596,PWY-6461,peptidoglycan cross-bridge biosynthesis II (E. faecium)
+1597,PWY-6462,peptidoglycan cross-bridge biosynthesis III (Enterococcus faecalis)
+1598,PWY-6463,peptidoglycan cross-bridge biosynthesis IV (Weissella viridescens)
+1599,PWY-6464,polyvinyl alcohol degradation
+1600,PWY-6466,pyridoxal 5'-phosphate biosynthesis II
+1601,PWY-6467,Kdo transfer to lipid IVA III (Chlamydia)
+1602,PWY-6470,peptidoglycan biosynthesis V (_-lactam resistance)
+1603,PWY-6471,peptidoglycan biosynthesis IV (Enterococcus faecium)
+1604,PWY-6473,4-aminobutanoate degradation IV
+1605,PWY-6475,trans-lycopene biosynthesis II (plants)
+1606,PWY-6476,cytidylyl molybdenum cofactor biosynthesis
+1607,PWY-6477,gibberellin inactivation II (methylation)
+1608,PWY-6478,GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis
+1609,PWY-6481,L-dopachrome biosynthesis
+1610,PWY-6482,diphthamide biosynthesis (archaea)
+1611,PWY-6483,ceramide degradation
+1612,PWY-6486,D-galacturonate degradation II
+1613,PWY-6491,D-galacturonate degradation III
+1614,PWY-6493,chanoclavine I aldehyde biosynthesis
+1615,PWY-6494,gibberellin inactivation III (epoxidation)
+1616,PWY-6495,ergotamine biosynthesis
+1617,PWY-6497,D-galactarate degradation II
+1618,PWY-6498,eumelanin biosynthesis
+1619,PWY-6499,D-glucarate degradation II
+1620,PWY-6501,D-glucuronate degradation II
+1621,PWY-6502,oxidized GTP and dGTP detoxification
+1622,PWY-6503,superpathway of ergotamine biosynthesis
+1623,PWY-6504,anthranilate degradation IV (aerobic)
+1624,PWY-6505,L-tryptophan degradation XII (Geobacillus)
+1625,PWY-6507,4-deoxy-L-threo-hex-4-enopyranuronate degradation
+1626,PWY-6509,methanol oxidation to formaldehyde III
+1627,PWY-6510,methanol oxidation to formaldehyde II
+1628,PWY-6511,3-methylarginine biosynthesis
+1629,PWY-6512,"hydrogen oxidation III (anaerobic, NADP)"
+1630,PWY-6515,phloridzin biosynthesis
+1631,PWY-6516,superpathway of microbial D-galacturonate and D-glucuronate degradation
+1632,PWY-6517,N-acetylglucosamine degradation II
+1633,PWY-6518,glycocholate metabolism (bacteria)
+1634,PWY-6519,8-amino-7-oxononanoate biosynthesis I
+1635,PWY-6520,nonaprenyl diphosphate biosynthesis II
+1636,PWY-6523,nitrite-dependent anaerobic methane oxidation
+1637,PWY-6524,lychnose and isolychnose biosynthesis
+1638,PWY-6525,stellariose and mediose biosynthesis
+1639,PWY-6526,limonene degradation III (to perillate)
+1640,PWY-6527,stachyose degradation
+1641,PWY-6529,chlorate reduction
+1642,PWY-6530,perchlorate reduction
+1643,PWY-6531,mannitol cycle
+1644,PWY-6532,diphenylamine degradation
+1645,PWY-6533,aniline degradation
+1646,PWY-6534,phenylethylamine degradation II
+1647,PWY-6535,4-aminobutanoate degradation I
+1648,PWY-6536,4-aminobutanoate degradation III
+1649,PWY-6537,4-aminobutanoate degradation II
+1650,PWY-6538,"caffeine degradation III (bacteria, via demethylation)"
+1651,PWY-6539,(Z)-phenylmethanethial S-oxide biosynthesis
+1652,PWY-6540,costunolide biosynthesis
+1653,PWY-6543,4-aminobenzoate biosynthesis
+1654,PWY-6544,superpathway of C28 brassinosteroid biosynthesis
+1655,PWY-6545,pyrimidine deoxyribonucleotides de novo biosynthesis III
+1656,PWY-6546,brassinosteroids inactivation
+1657,PWY-6549,L-glutamine biosynthesis III
+1658,PWY-6550,carbazole degradation
+1659,PWY-6552,"caffeine degradation I (main, plants)"
+1660,PWY-6553,caffeine degradation II
+1661,PWY-6554,"1D-myo-inositol hexakisphosphate biosynthesis V (from Ins(1,3,4)P3)"
+1662,PWY-6555,superpathway of 1D-myo-inositol hexakisphosphate biosynthesis (plants)
+1663,PWY-6556,pyrimidine ribonucleosides salvage II
+1664,PWY-6557,glycoaminoglycan-protein linkage region biosynthesis
+1665,PWY-6558,heparan sulfate biosynthesis (late stages)
+1666,PWY-6559,spermidine biosynthesis II
+1667,PWY-6562,norspermidine biosynthesis
+1668,PWY-6564,heparan sulfate biosynthesis
+1669,PWY-6565,superpathway of polyamine biosynthesis III
+1670,PWY-6566,chondroitin biosynthesis
+1671,PWY-6567,chondroitin sulfate biosynthesis (late stages)
+1672,PWY-6568,dermatan sulfate biosynthesis (late stages)
+1673,PWY-6569,chondroitin sulfate biosynthesis
+1674,PWY-6571,dermatan sulfate biosynthesis
+1675,PWY-6572,chondroitin sulfate degradation I (bacterial)
+1676,PWY-6573,chondroitin sulfate degradation (metazoa)
+1677,PWY-6574,achromobactin biosynthesis
+1678,PWY-6575,juvenile hormone III biosynthesis I
+1679,PWY-6576,dermatan sulfate degradation (metazoa)
+1680,PWY-6577,farnesylcysteine salvage pathway
+1681,PWY-6578,8-amino-7-oxononanoate biosynthesis III
+1682,PWY-6580,phosphatidylinositol biosynthesis I (bacteria)
+1683,PWY-6581,"spirilloxanthin and 2,2'-diketo-spirilloxanthin biosynthesis"
+1684,PWY-6583,pyruvate fermentation to butanol I
+1685,PWY-6585,2-methylketone biosynthesis
+1686,PWY-6587,pyruvate fermentation to ethanol III
+1687,PWY-6588,pyruvate fermentation to acetone
+1688,PWY-6590,superpathway of Clostridium acetobutylicum acidogenic fermentation
+1689,PWY-6591,manganese oxidation I
+1690,PWY-6592,manganese oxidation II
+1691,PWY-6593,sulfoacetate degradation
+1692,PWY-6594,superpathway of Clostridium acetobutylicum solventogenic fermentation
+1693,PWY-6595,superpathway of guanosine nucleotides degradation (plants)
+1694,PWY-6596,adenosine nucleotides degradation I
+1695,PWY-6598,sciadonate biosynthesis
+1696,PWY-6599,guanine and guanosine salvage II
+1697,PWY-6602,C-glycosylflavone biosynthesis I
+1698,PWY-6603,dicranin biosynthesis
+1699,PWY-6604,superpathway of Clostridium acetobutylicum acidogenic and solventogenic fermentation
+1700,PWY-6605,adenine and adenosine salvage II
+1701,PWY-6606,guanosine nucleotides degradation II
+1702,PWY-6607,guanosine nucleotides degradation I
+1703,PWY-6608,guanosine nucleotides degradation III
+1704,PWY-6609,adenine and adenosine salvage III
+1705,PWY-6610,adenine and adenosine salvage IV
+1706,PWY-6611,adenine and adenosine salvage V
+1707,PWY-6612,superpathway of tetrahydrofolate biosynthesis
+1708,PWY-6613,"tetrahydrofolate salvage from 5,10-methenyltetrahydrofolate"
+1709,PWY-6614,tetrahydrofolate biosynthesis
+1710,PWY66-161,oxidative ethanol degradation III
+1711,PWY66-162,ethanol degradation IV
+1712,PWY-6616,sulfolactate degradation I
+1713,PWY-6617,adenosine nucleotides degradation III
+1714,PWY-6618,guanine and guanosine salvage III
+1715,PWY-6619,adenine and adenosine salvage VI
+1716,PWY66-201,nicotine degradation IV
+1717,PWY-6620,guanine and guanosine salvage
+1718,PWY66-21,ethanol degradation II
+1719,PWY-6621,salicylate glucosides biosynthesis I
+1720,PWY66-221,nicotine degradation V
+1721,PWY-6622,heptadecane biosynthesis
+1722,PWY-6623,salicylate glucosides biosynthesis II
+1723,PWY66-241,bupropion degradation
+1724,PWY-6624,salicylate glucosides biosynthesis III
+1725,PWY-6626,CDP-2-glycerol biosynthesis
+1726,PWY-6627,salinosporamide A biosynthesis
+1727,PWY-6628,superpathway of L-phenylalanine biosynthesis
+1728,PWY-6629,superpathway of L-tryptophan biosynthesis
+1729,PWY66-301,catecholamine biosynthesis
+1730,PWY-6630,superpathway of L-tyrosine biosynthesis
+1731,PWY-6631,O -methylation of tricetin
+1732,PWY-6632,"caffeine degradation IV (bacteria, via demethylation and oxidation)"
+1733,PWY-6633,"caffeine degradation V (bacteria, via trimethylurate)"
+1734,PWY66-341,cholesterol biosynthesis I
+1735,PWY-6634,"2,3-dihydroxypropane-1-sulfonate degradation"
+1736,PWY66-366,flavin biosynthesis IV (mammalian)
+1737,PWY66-367,ketogenesis
+1738,PWY66-368,ketolysis
+1739,PWY-6636,salicylate degradation III
+1740,PWY66-373,sucrose degradation V (sucrose &alpha;-glucosidase)
+1741,PWY66-374,C20 prostanoid biosynthesis
+1742,PWY66-375,leukotriene biosynthesis
+1743,PWY66-377,pregnenolone biosynthesis
+1744,PWY66-378,androgen biosynthesis
+1745,PWY-6637,sulfolactate degradation II
+1746,PWY66-380,estradiol biosynthesis I (via estrone)
+1747,PWY66-381,glucocorticoid biosynthesis
+1748,PWY66-382,mineralocorticoid biosynthesis
+1749,PWY66-387,fatty acid &alpha;-oxidation II
+1750,PWY66-388,fatty acid &alpha;-oxidation III
+1751,PWY66-389,phytol degradation
+1752,PWY-6638,sulfolactate degradation III
+1753,PWY66-391,fatty acid _-oxidation VI (peroxisome)
+1754,PWY66-392,lipoxin biosynthesis
+1755,PWY66-393,aspirin-triggered lipoxin biosynthesis
+1756,PWY66-394,aspirin triggered resolvin E biosynthesis
+1757,PWY66-395,aspirin triggered resolvin D biosynthesis
+1758,PWY66-397,resolvin D biosynthesis
+1759,PWY66-398,TCA cycle III (animals)
+1760,PWY66-399,gluconeogenesis III
+1761,PWY66-3,"cholesterol biosynthesis II (via 24,25-dihydrolanosterol)"
+1762,PWY66-409,superpathway of purine nucleotide salvage
+1763,PWY-6640,salicylate degradation IV
+1764,PWY-6641,superpathway of sulfolactate degradation
+1765,PWY66-420,carnosine biosynthesis
+1766,PWY66-421,homocarnosine biosynthesis
+1767,PWY66-422,D-galactose degradation V (Leloir pathway)
+1768,PWY66-423,"fructose 2,6-bisphosphate biosynthesis"
+1769,PWY66-425,L-lysine degradation II (L-pipecolate pathway)
+1770,PWY66-426,hydrogen sulfide biosynthesis II (mammalian)
+1771,PWY66-428,L-threonine degradation V
+1772,PWY-6642,(R)-cysteate degradation
+1773,PWY-6643,coenzyme M biosynthesis II
+1774,PWY-6644,fluoroacetate and fluorothreonine biosynthesis
+1775,PWY-6645,labdane-type diterpenes biosynthesis
+1776,PWY-6646,fluoroacetate degradation
+1777,PWY-6648,rhamnolipid biosynthesis
+1778,PWY-6649,glycolate and glyoxylate degradation III
+1779,PWY66-4,cholesterol biosynthesis III (via desmosterol)
+1780,PWY-6650,juvenile hormone III biosynthesis II
+1781,PWY-6653,ent -kaurene biosynthesis II
+1782,PWY-6654,phosphopantothenate biosynthesis III
+1783,PWY-6655,xanthan biosynthesis
+1784,PWY-6657,polyhydroxydecanoate biosynthesis
+1785,PWY-6658,acetan biosynthesis
+1786,PWY-6659,fusicoccin A biosynthesis
+1787,PWY66-5,superpathway of cholesterol biosynthesis
+1788,PWY-6660,2-heptyl-3-hydroxy-4(1H)-quinolone biosynthesis
+1789,PWY-6661,4-hydroxy-2(1H)-quinolone biosynthesis
+1790,PWY-6662,superpathway of quinolone and alkylquinolone biosynthesis
+1791,PWY-6664,di-myo-inositol phosphate biosynthesis
+1792,PWY-6665,pterostilbene biosynthesis
+1793,PWY6666-1,anandamide degradation
+1794,PWY6666-2,dopamine degradation
+1795,PWY-6666,pyocyanin biosynthesis
+1796,PWY-6667,resveratrol degradation
+1797,PWY-6668,"(E,E)-4,8,12-trimethyltrideca-1,3,7,11-tetraene biosynthesis"
+1798,PWY-6669,&delta;-guaiene biosynthesis
+1799,PWY-6670,citronellol degradation
+1800,PWY-6672,cis-genanyl-CoA degradation
+1801,PWY-6673,caffeoylglucarate biosynthesis
+1802,PWY-6675,sulfur oxidation IV (intracellular sulfur)
+1803,PWY-6676,superpathway of sulfide oxidation (phototrophic sulfur bacteria)
+1804,PWY-6677,thiosulfate oxidation IV (multienzyme complex)
+1805,PWY-6678,geraniol and nerol degradation
+1806,PWY-6679,jadomycin biosynthesis
+1807,PWY-6681,neurosporaxanthin biosynthesis
+1808,PWY-6682,dehydrophos biosynthesis
+1809,PWY-6683,sulfate reduction III (assimilatory)
+1810,PWY-6684,glucosinolate breakdown (via thiocyanate-forming protein)
+1811,PWY-6685,glucosylglycerate biosynthesis II
+1812,PWY-6686,mannosylglucosylglycerate biosynthesis I
+1813,PWY-6687,mannosylglucosylglycerate biosynthesis II
+1814,PWY-6688,thyronamine and iodothyronamine metabolism
+1815,PWY-6689,tRNA splicing
+1816,PWY-6690,cinnamate and 3-hydroxycinnamate degradation to 2-oxopent-4-enoate
+1817,PWY-6691,plaunotol biosynthesis
+1818,PWY-6692,Fe(II) oxidation
+1819,PWY-6693,galactose degradation IV
+1820,PWY-6694,oxalate degradation I
+1821,PWY-6695,oxalate degradation II
+1822,PWY-6696,oxalate degradation III
+1823,PWY-6697,oxalate degradation IV
+1824,PWY-6698,oxalate degradation V
+1825,PWY-6699,oxalate biosynthesis
+1826,PWY-66,GDP-L-fucose biosynthesis I (from GDP-D-mannose)
+1827,PWY-6700,queuosine biosynthesis
+1828,PWY-6703,preQ0 biosynthesis
+1829,PWY-6704,L-ascorbate degradation IV
+1830,PWY-6707,gallate biosynthesis
+1831,PWY-6708,ubiquinol-8 biosynthesis (prokaryotic)
+1832,PWY-6710,poly-hydroxy fatty acids biosynthesis
+1833,PWY-6711,archaeosine biosynthesis
+1834,PWY-6713,L-rhamnose degradation II
+1835,PWY-6714,L-rhamnose degradation III
+1836,PWY-6717,"(1,4)-_-xylan degradation"
+1837,PWY-6718,sulfoacetaldehyde degradation III
+1838,PWY-6720,toyocamycin biosynthesis
+1839,PWY-6721,sangivamycin biosynthesis
+1840,PWY-6722,candicidin biosynthesis
+1841,PWY-6724,starch degradation II
+1842,PWY-6728,methylaspartate cycle
+1843,PWY-6730,methylhalides biosynthesis (plants)
+1844,PWY-6731,starch degradation III
+1845,PWY-6733,sporopollenin precursors biosynthesis
+1846,PWY-6735,starch degradation IV
+1847,PWY-6736,sulfur volatiles biosynthesis
+1848,PWY-6737,starch degradation V
+1849,PWY-6738,pinitol biosynthesis I
+1850,PWY-6739,pinitol biosynthesis II
+1851,PWY-6742,methane oxidation to methanol II
+1852,PWY-6744,hydrogen production I
+1853,PWY-6745,phytochelatins biosynthesis
+1854,PWY-6748,nitrate reduction VII (denitrification)
+1855,PWY-6749,CMP-legionaminate biosynthesis I
+1856,PWY-6751,superpathway of hydrogen production
+1857,PWY-6752,o-diquinones biosynthesis
+1858,PWY-6753,S-methyl-5'-thioadenosine degradation III
+1859,PWY-6754,S-methyl-5'-thioadenosine degradation I
+1860,PWY-6756,S-methyl-5'-thioadenosine degradation II
+1861,PWY-6758,hydrogen production II
+1862,PWY-6759,hydrogen production III
+1863,PWY-6760,xylose degradation III
+1864,PWY-6762,salicylate glucosides biosynthesis IV
+1865,PWY-6763,salicortin biosynthesis
+1866,PWY-6765,hydrogen production IV
+1867,PWY-6766,salicin biosynthesis
+1868,PWY-6767,"4,4'-diapolycopenedioate biosynthesis"
+1869,PWY-6769,rhamnogalacturonan type I degradation I (fungi)
+1870,PWY-6771,rhamnogalacturonan type I degradation II (bacteria)
+1871,PWY-6772,hydrogen production V
+1872,PWY-6773,callose biosynthesis
+1873,PWY-6778,laminaribiose degradation
+1874,PWY-6780,hydrogen production VI
+1875,PWY-6781,chlorogenic acid degradation
+1876,PWY-6784,cellulose and hemicellulose degradation (cellulolosome)
+1877,PWY-6785,hydrogen production VIII
+1878,PWY-6786,detoxification of reactive carbonyls in chloroplasts
+1879,PWY-6787,flavonoid biosynthesis (in equisetum)
+1880,PWY-6788,cellulose degradation II (fungi)
+1881,PWY-6789,"(1,3)-_-D-xylan degradation"
+1882,PWY-6790,L-arabinan degradation
+1883,PWY-6791,xyloglucan degradation I (endoglucanase)
+1884,PWY-6792,scopoletin biosynthesis
+1885,PWY-6794,adenosine 5'-phosphoramidate biosynthesis
+1886,PWY-6795,"diacylglyceryl-N,N,N-trimethylhomoserine biosynthesis"
+1887,PWY-6797,6-hydroxymethyl-dihydropterin diphosphate biosynthesis II (archaea)
+1888,PWY-6799,fatty acid biosynthesis (plant mitochondria)
+1889,PWY-6801,volatile esters biosynthesis (during fruit ripening)
+1890,PWY-6802,salidroside biosynthesis
+1891,PWY-6803,phosphatidylcholine acyl editing
+1892,PWY-6804,diacylglycerol biosynthesis (PUFA enrichment in oilseed)
+1893,PWY-6805,cellulose degradation I (cellulosome)
+1894,PWY-6806,carotenoid cleavage
+1895,PWY-6807,xyloglucan degradation II (exoglucanase)
+1896,PWY-6808,dTDP-D-forosamine biosynthesis
+1897,PWY-6809,neoxanthin biosynthesis
+1898,PWY-6812,xyloglucan degradation III (cellobiohydrolase)
+1899,PWY-6813,glucuronoarabinoxylan degradation
+1900,PWY-6815,porphyran degradation
+1901,PWY-6816,agarose degradation
+1902,PWY-6817,&lambda;-carrageenan degradation
+1903,PWY-6818,ornithine lipid biosynthesis
+1904,PWY-681,dibenzothiophene desulfurization
+1905,PWY-6820,diphyllin biosynthesis
+1906,PWY-6821,&kappa;-carrageenan degradation
+1907,PWY-6822,&iota;-carrageenan degradation
+1908,PWY-6823,molybdenum cofactor biosynthesis
+1909,PWY-6824,justicidin B biosynthesis
+1910,PWY-6825,phosphatidylcholine biosynthesis V
+1911,PWY-6826,phosphatidylcholine biosynthesis VI
+1912,PWY-6827,gellan degradation
+1913,PWY-6828,linezolid resistance
+1914,PWY-6829,tRNA methylation (yeast)
+1915,PWY-6830,superpathway of methanogenesis
+1916,PWY-6831,pyrrolnitrin biosynthesis
+1917,PWY-6832,2-aminoethylphosphonate degradation II
+1918,PWY-6834,spermidine biosynthesis III
+1919,PWY-6835,6-gingerol biosynthesis
+1920,PWY-6836,santalene biosynthesis II
+1921,PWY-6837,"fatty acid beta-oxidation V (unsaturated, odd number, di-isomerase-dependent)"
+1922,PWY-6839,2-aminoethylphosphonate biosynthesis
+1923,PWY-6840,homoglutathione biosynthesis
+1924,PWY-6841,homophytochelatin biosynthesis
+1925,PWY-6842,glutathione-mediated detoxification II
+1926,PWY-6845,nitric oxide biosynthesis (plants)
+1927,PWY-6848,rutin degradation
+1928,PWY-6852,senecionine N-oxide biosynthesis
+1929,PWY-6853,ethylene biosynthesis II (microbes)
+1930,PWY-6854,ethylene biosynthesis III (microbes)
+1931,PWY-6855,chitin degradation I (archaea)
+1932,PWY-6857,retinol biosynthesis
+1933,PWY-6859,all-trans-farnesol biosynthesis
+1934,PWY-6861,the visual cycle I (vertebrates)
+1935,PWY-6863,pyruvate fermentation to hexanol
+1936,PWY-6871,3-methylbutanol biosynthesis
+1937,PWY-6872,retinoate biosynthesis I
+1938,PWY-6873,long chain fatty acid ester synthesis for microdiesel production
+1939,PWY-6875,retinoate biosynthesis II
+1940,PWY-6876,isopropanol biosynthesis
+1941,PWY-6883,pyruvate fermentation to butanol II
+1942,PWY-6886,1-butanol autotrophic biosynthesis
+1943,PWY-6887,kauralexin biosynthesis
+1944,PWY-6888,zealexin biosynthesis
+1945,PWY-6890,4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis
+1946,PWY-6891,thiazole biosynthesis II (Bacillus)
+1947,PWY-6892,thiazole biosynthesis I (E. coli)
+1948,PWY-6893,thiamin diphosphate biosynthesis II (Bacillus)
+1949,PWY-6894,thiamin diphosphate biosynthesis I (E. coli)
+1950,PWY-6895,superpathway of thiamin diphosphate biosynthesis II
+1951,PWY-6896,thiamin salvage I
+1952,PWY-6897,thiamin salvage II
+1953,PWY-6898,thiamin salvage III
+1954,PWY-6899,base-degraded thiamin salvage
+1955,PWY-6900,(Z)-butanethial-S-oxide biosynthesis
+1956,PWY-6901,superpathway of glucose and xylose degradation
+1957,PWY-6902,chitin degradation II
+1958,PWY-6906,chitin derivatives degradation
+1959,PWY-6907,thiamin diphosphate biosynthesis III (Staphylococcus)
+1960,PWY-6908,thiamin diphosphate biosynthesis IV (eukaryotes)
+1961,PWY-6909,thiazole biosynthesis III (eukaryotes)
+1962,PWY-6910,hydroxymethylpyrimidine salvage
+1963,PWY-6913,methylbutenol biosynthesis
+1964,PWY-6914,sophoraflavanone G biosynthesis
+1965,PWY-6915,pentalenolactone biosynthesis
+1966,PWY-6917,vernolate biosynthesis III
+1967,PWY-6919,neopentalenoketolactone and pentalenate biosynthesis
+1968,PWY-6922,L-N&delta;-acetylornithine biosynthesis
+1969,PWY-6923,ricinine degradation
+1970,PWY-6926,pyrethrin I biosynthesis
+1971,PWY-6927,chlorophyll a degradation II
+1972,PWY-6928,superpathway of cholesterol degradation I (cholesterol oxidase)
+1973,PWY-6930,phenolic malonylglucosides biosynthesis
+1974,PWY-6931,seleno-amino acid detoxification and volatilization I
+1975,PWY-6932,selenate reduction
+1976,PWY-6933,seleno-amino acid detoxification and volatilization III
+1977,PWY-6935,seleno-amino acid detoxification and volatilization II
+1978,PWY-6936,seleno-amino acid biosynthesis
+1979,PWY-6937,superpathway of testosterone and androsterone degradation
+1980,PWY-6938,NADH repair
+1981,PWY-6940,icosapentaenoate biosynthesis III (fungi)
+1982,PWY-6941,styrene degradation
+1983,PWY-6942,dTDP-D-desosamine biosynthesis
+1984,PWY-6943,testosterone and androsterone degradation to androstendione
+1985,PWY-6944,androstenedione degradation
+1986,PWY-6945,cholesterol degradation to androstenedione I (cholesterol oxidase)
+1987,PWY-6946,cholesterol degradation to androstenedione II (cholesterol dehydrogenase)
+1988,PWY-6947,superpathway of cholesterol degradation II (cholesterol dehydrogenase)
+1989,PWY-6948,sitosterol degradation to androstenedione
+1990,PWY-6949,DIBOA-glucoside biosynthesis
+1991,PWY-6950,DIMBOA-glucoside biosynthesis
+1992,PWY-6952,glycerophosphodiester degradation
+1993,PWY-6953,"dTDP-3-acetamido-3,6-dideoxy-&alpha;-D-galactose biosynthesis"
+1994,PWY-6954,superpathway of aromatic compound degradation via 2-oxopent-4-enoate
+1995,PWY-6955,lincomycin biosynthesis
+1996,PWY-6956,naphthalene degradation to acetyl-CoA
+1997,PWY-6957,mandelate degradation to acetyl-CoA
+1998,PWY-6958,icosapentaenoate biosynthesis I (lower eukaryotes)
+1999,PWY-6959,L-ascorbate degradation V
+2000,PWY-695,abscisic acid biosynthesis
+2001,PWY-6960,L-ascorbate degradation III
+2002,PWY-6961,"L-ascorbate degradation II (bacterial, aerobic)"
+2003,PWY-6962,superpathway of trimethylamine degradation
+2004,PWY-6963,ammonia assimilation cycle I
+2005,PWY-6964,ammonia assimilation cycle II
+2006,PWY-6965,methylamine degradation II
+2007,PWY-6966,methanol oxidation to formaldehyde I
+2008,PWY-6967,methylamine degradation I
+2009,PWY-6968,trimethylamine degradation
+2010,PWY-6969,TCA cycle V (2-oxoglutarate:ferredoxin oxidoreductase)
+2011,PWY-6970,acetyl-CoA biosynthesis II (NADP-dependent pyruvate dehydrogenase)
+2012,PWY-6971,oleandomycin biosynthesis
+2013,PWY-6972,oleandomycin activation/inactivation
+2014,PWY-6973,"dTDP-D-olivose, dTDP-D-oliose and dTDP-D-mycarose biosynthesis"
+2015,PWY-6974,dTDP-L-olivose biosynthesis
+2016,PWY-6975,superpathway of erythromycin biosynthesis (without sugar biosynthesis)
+2017,PWY-6976,dTDP-L-mycarose biosynthesis
+2018,PWY-6977,superpathway of erythromycin biosynthesis
+2019,PWY-6978,plastoquinol-9 biosynthesis II
+2020,PWY-6981,chitin biosynthesis
+2021,PWY-6982,umbelliferone biosynthesis
+2022,PWY-6983,tetrahydrobiopterin biosynthesis III
+2023,PWY-6984,lipoate salvage II
+2024,PWY-6986,alginate degradation
+2025,PWY-6987,lipoate biosynthesis and incorporation III (Bacillus)
+2026,PWY-6989,(-)-camphor degradation
+2027,PWY-6990,(+)-camphor biosynthesis
+2028,PWY-6991,(-)-camphor biosynthesis
+2029,PWY-6992,"1,5-anhydrofructose degradation"
+2030,PWY-6993,nicotine degradation II (pyrrolidine pathway)
+2031,PWY-6994,L-pyrrolysine biosynthesis
+2032,PWY-6995,5-hydroxymethylfurfural degradation
+2033,PWY-6996,daidzin and daidzein degradation
+2034,PWY-6997,furfural degradation
+2035,PWY-6998,CDP-D-arabitol biosynthesis
+2036,PWY-6999,theophylline degradation
+2037,PWY-699,brassinosteroid biosynthesis I
+2038,PWY-6,GDP-L-fucose biosynthesis II (from L-fucose)
+2039,PWY-7000,kanamycin biosynthesis
+2040,PWY-7002,4-hydroxyacetophenone degradation
+2041,PWY-7003,glycerol degradation to butanol
+2042,PWY-7006,4-amino-3-hydroxybenzoate degradation
+2043,PWY-7007,methyl ketone biosynthesis
+2044,PWY-7008,2-hydroxybiphenyl degradation
+2045,PWY-7009,"2,2'-dihydroxybiphenyl degradation"
+2046,PWY-7010,2-propylphenol degradation
+2047,PWY-7011,2-isopropylphenol degradation
+2048,PWY-7013,"L-1,2-propanediol degradation"
+2049,PWY-7014,paromamine biosynthesis I
+2050,PWY-7015,ribostamycin biosynthesis
+2051,PWY-7016,neomycin biosynthesis
+2052,PWY-7018,paromomycin biosynthesis
+2053,PWY-7019,butirosin biosynthesis
+2054,PWY-701,L-methionine degradation II
+2055,PWY-7020,superpathway of butirocin biosynthesis
+2056,PWY-7021,superpathway of neomycin biosynthesis
+2057,PWY-7022,paromamine biosynthesis II
+2058,PWY-7024,superpathway of the 3-hydroxypropanoate cycle
+2059,PWY-7025,gentamicin biosynthesis
+2060,PWY-7026,terminal olefins biosynthesis I
+2061,PWY-7027,"hentriaconta-3,6,9,12,15,19,22,25,28-nonaene biosynthesis"
+2062,PWY-7028,"UDP-N,N'-diacetylbacillosamine biosynthesis"
+2063,PWY-7029,terminal olefins biosynthesis II
+2064,PWY-702,L-methionine biosynthesis II
+2065,PWY-7031,protein N-glycosylation (bacterial)
+2066,PWY-7032,alkane biosynthesis I
+2067,PWY-7033,alkane biosynthesis II
+2068,PWY-7035,(Z)-9-tricosene biosynthesis
+2069,PWY-7036,very long chain fatty acid biosynthesis II
+2070,PWY-7037,protein O-glycosylation (bacterial)
+2071,PWY-7039,"phosphatidate metabolism, as a signaling molecule"
+2072,PWY-7040,violacein biosynthesis
+2073,PWY-7041,the visual cycle II (molluscs)
+2074,PWY-7042,the visual cycle (insects)
+2075,PWY-7043,11-cis-3-hydroxyretinal biosynthesis
+2076,PWY-7044,5-nitroanthranilate degradation
+2077,PWY-7045,mithramycin biosynthesis
+2078,PWY-7046,4-coumarate degradation (anaerobic)
+2079,PWY-7049,icosapentaenoate biosynthesis II (metazoa)
+2080,PWY-7050,icosapentaenoate biosynthesis IV (bacteria)
+2081,PWY-7052,cyanophycin metabolism
+2082,PWY-7053,docosahexaenoate biosynthesis I (lower eukaryotes)
+2083,PWY-7054,N-acetylglutaminylglutamine amide biosynthesis
+2084,PWY-7055,daphnetin modification
+2085,PWY-7056,daphnin interconversion
+2086,PWY-7057,cichoriin interconversion
+2087,PWY-7058,esculetin modification
+2088,PWY-7059,fumigaclavine biosynthesis
+2089,PWY-7064,3-amino-3-phenylpropanoyl-CoA biosynthesis
+2090,PWY-7065,"2&alpha;,7_-dihydroxylation of taxusin"
+2091,PWY-7066,glycyrrhetinate biosynthesis
+2092,PWY-7067,betulinate biosynthesis
+2093,PWY-7068,ursolate biosynthesis
+2094,PWY-7069,oleanolate biosynthesis
+2095,PWY-7070,steviol biosynthesis
+2096,PWY-7071,steviol glucoside biosynthesis (rebaudioside A biosynthesis)
+2097,PWY-7072,hopanoid biosynthesis (bacteria)
+2098,PWY-7074,phenylethanol glycoconjugate biosynthesis
+2099,PWY-7075,phenylethyl acetate biosynthesis
+2100,PWY-7076,"3,5-dimethoxytoluene biosynthesis"
+2101,PWY-7077,N-acetyl-D-galactosamine degradation
+2102,PWY-7079,geodin biosynthesis
+2103,PWY-7080,asterrate biosynthesis
+2104,PWY-7081,4-aminophenol degradation
+2105,PWY-7082,ammonia oxidation IV (autotrophic ammonia oxidizers)
+2106,PWY-7084,nitrifier denitrification
+2107,PWY-7085,triethylamine degradation
+2108,PWY-7087,2-methylisoborneol biosynthesis
+2109,PWY-7088,taxiphyllin biosynthesis
+2110,PWY-7089,taxiphyllin bioactivation
+2111,PWY-7090,"UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis"
+2112,PWY-7091,linustatin bioactivation
+2113,PWY-7092,neolinustatin bioactivation
+2114,PWY-7093,vicianin bioactivation
+2115,PWY-7094,fatty acid salvage
+2116,PWY-7095,"3,4-dihydroxymandelonitrile _-D-glucose biosynthesis"
+2117,PWY-7096,triclosan resistance
+2118,PWY-7097,vanillin and vanillate degradation I
+2119,PWY-7098,vanillin and vanillate degradation II
+2120,PWY-7100,spinosyn A biosynthesis
+2121,PWY-7101,5-deoxystrigol biosynthesis
+2122,PWY-7102,bisabolene biosynthesis
+2123,PWY-7104,dTDP-L-megosamine biosynthesis
+2124,PWY-7105,olivetol biosynthesis (olivetol synthase by-products synthesis)
+2125,PWY-7106,erythromycin D biosynthesis
+2126,PWY-7108,erythromycin A biosynthesis
+2127,PWY-7109,megalomicin A biosynthesis
+2128,PWY-7110,superpathway of megalomicin A biosynthesis
+2129,PWY-7111,pyruvate fermentation to isobutanol (engineered)
+2130,PWY-7112,4-hydroxy-2-nonenal detoxification
+2131,PWY-7113,furcatin degradation
+2132,PWY-7114,tea aroma glycosidic precursor bioactivation
+2133,PWY-7115,"C4 photosynthetic carbon assimilation cycle, NAD-ME type"
+2134,PWY-7117,"C4 photosynthetic carbon assimilation cycle, PEPCK type"
+2135,PWY-7118,chitin degradation to ethanol
+2136,PWY-7119,sphingolipid recycling and degradation (yeast)
+2137,PWY-7120,esterified suberin biosynthesis
+2138,PWY-7124,ethylene biosynthesis V (engineered)
+2139,PWY-7126,ethylene biosynthesis IV
+2140,PWY-7127,CDP-D-mannitol biosynthesis
+2141,PWY-7128,nicotine degradation III (VPP pathway)
+2142,PWY-7129,quercetin glucoside biosynthesis (Allium)
+2143,PWY-7130,L-glucose degradation
+2144,PWY-7131,CMP-legionaminate biosynthesis II
+2145,PWY-7133,quercetin glucoside degradation (Allium)
+2146,PWY-7134,rutin degradation (plants)
+2147,PWY-7135,emetine biosynthesis
+2148,PWY-7136,_ myrcene degradation
+2149,PWY-7137,quercetin gentiotetraside biosynthesis
+2150,PWY-7138,noscapine biosynthesis
+2151,PWY-7139,sesaminol glucoside biosynthesis
+2152,PWY-7140,myricetin gentiobioside biosynthesis
+2153,PWY-7141,linalool biosynthesis II
+2154,PWY-7142,cyanide detoxification II
+2155,PWY-7143,kaempferol gentiobioside biosynthesis
+2156,PWY-7145,genistin gentiobioside biosynthesis
+2157,PWY-7147,8-amino-7-oxononanoate biosynthesis II
+2158,PWY-7149,superpathway polymethylated quercetin/quercetagetin glucoside biosynthesis (Chrysosplenium)
+2159,PWY-7150,polymethylated quercetin glucoside biosynthesis I - quercetin series (Chrysosplenium)
+2160,PWY-7151,polymethylated quercetin glucoside biosynthesis II - quercetagetin series (Chrysosplenium)
+2161,PWY-7152,pinolenate and coniferonate biosynthesis
+2162,PWY-7153,grixazone biosynthesis
+2163,PWY-7154,ergosterol biosynthesis II
+2164,PWY-7155,7-dehydroporiferasterol biosynthesis
+2165,PWY-7156,superpathway of ergosterol biosynthesis II
+2166,PWY-7157,eupatolitin 3-O-glucoside biosynthesis
+2167,PWY-7158,L-phenylalanine degradation V
+2168,PWY-7159,"chlorophyllide a biosynthesis III (aerobic, light independent)"
+2169,PWY-7160,polymethylated myricetin biosynthesis (tomato)
+2170,PWY-7161,polymethylated quercetin biosynthesis
+2171,PWY-7163,polymethylated kaempferol biosynthesis
+2172,PWY-7164,chlorophyll a degradation III
+2173,PWY-7165,L-ascorbate biosynthesis VI (engineered pathway)
+2174,PWY-7166,kaempferide triglycoside biosynthesis
+2175,PWY-7167,choline degradation III
+2176,PWY-7168,flavonol acylglucoside biosynthesis I - kaempferol derivatives
+2177,PWY-7169,hyperxanthone E biosynthesis
+2178,PWY-7170,phytochromobilin biosynthesis
+2179,PWY-7171,flavonol acylglucoside biosynthesis II - isorhamnetin derivatives
+2180,PWY-7172,flavonol acylglucoside biosynthesis III - quercetin derivatives
+2181,PWY-7173,quercetin triglucoside biosynthesis
+2182,PWY-7174,S-methyl-5-thio-&alpha;-D-ribose 1-phosphate degradation II
+2183,PWY-7175,nostoxanthin biosynthesis
+2184,PWY-7176,UTP and CTP de novo biosynthesis
+2185,PWY-7177,UTP and CTP dephosphorylation II
+2186,PWY-7178,ethylene glycol biosynthesis
+2187,PWY-7179-1,purine deoxyribonucleosides degradation
+2188,PWY-7179,purine deoxyribonucleosides degradation I
+2189,PWY-7180,2'-deoxy-&alpha;-D-ribose 1-phosphate degradation
+2190,PWY-7181,pyrimidine deoxyribonucleosides degradation
+2191,PWY-7182,linalool biosynthesis I
+2192,PWY-7183,pyrimidine nucleobases salvage I
+2193,PWY-7184,pyrimidine deoxyribonucleotides de novo biosynthesis I
+2194,PWY-7185,UTP and CTP dephosphorylation I
+2195,PWY-7186,superpathway of scopolin and esculin biosynthesis
+2196,PWY-7187,pyrimidine deoxyribonucleotides de novo biosynthesis II
+2197,PWY-7188,C-glycosylflavone biosynthesis II
+2198,PWY-7189,C-glycosylflavone biosynthesis III
+2199,PWY-7191,kaempferol diglycoside biosynthesis (pollen-specific)
+2200,PWY-7192,quercetin diglycoside biosynthesis (pollen-specific)
+2201,PWY-7193,pyrimidine ribonucleosides salvage I
+2202,PWY-7194,pyrimidine nucleobases salvage II
+2203,PWY-7195,pyrimidine ribonucleosides salvage III
+2204,PWY-7196,superpathway of pyrimidine ribonucleosides salvage
+2205,PWY-7197,pyrimidine deoxyribonucleotide phosphorylation
+2206,PWY-7198,pyrimidine deoxyribonucleotides de novo biosynthesis IV
+2207,PWY-7199,pyrimidine deoxyribonucleosides salvage
+2208,PWY-7200,superpathway of pyrimidine deoxyribonucleoside salvage
+2209,PWY-7204,pyridoxal 5'-phosphate salvage II (plants)
+2210,PWY-7205,CMP phosphorylation
+2211,PWY-7206,pyrimidine deoxyribonucleotides dephosphorylation
+2212,PWY-7208,superpathway of pyrimidine nucleobases salvage
+2213,PWY-7209,superpathway of pyrimidine ribonucleosides degradation
+2214,PWY-7210,pyrimidine deoxyribonucleotides biosynthesis from CTP
+2215,PWY-7211,superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis
+2216,PWY-7212,baicalein metabolism
+2217,PWY-721,3-methylquinoline degradation
+2218,PWY-7213,wogonin metabolism
+2219,PWY-7214,baicalein degradation (hydrogen peroxide detoxification)
+2220,PWY-7216,(R)- and (S)-3-hydroxybutanoate biosynthesis
+2221,PWY-7218,photosynthetic 3-hydroxybutanoate biosynthesis (engineered)
+2222,PWY-7219,adenosine ribonucleotides de novo biosynthesis
+2223,PWY-7220,adenosine deoxyribonucleotides de novo biosynthesis II
+2224,PWY-7221,guanosine ribonucleotides de novo biosynthesis
+2225,PWY-7222,guanosine deoxyribonucleotides de novo biosynthesis II
+2226,PWY-7224,purine deoxyribonucleosides salvage
+2227,PWY-7226,guanosine deoxyribonucleotides de novo biosynthesis I
+2228,PWY-7227,adenosine deoxyribonucleotides de novo biosynthesis
+2229,PWY-7228,superpathway of guanosine nucleotides de novo biosynthesis I
+2230,PWY-7229,superpathway of adenosine nucleotides de novo biosynthesis I
+2231,PWY-722,nicotinate degradation I
+2232,PWY-7230,ubiquinol-6 biosynthesis from 4-aminobenzoate (eukaryotic)
+2233,PWY-7232,gibberellin biosynthesis V
+2234,PWY-7233,ubiquinol-6 bypass biosynthesis (eukaryotic)
+2235,PWY-7234,inosine-5'-phosphate biosynthesis III
+2236,PWY-7235,superpathway of ubiquinol-6 biosynthesis (eukaryotic)
+2237,PWY-7236,mycocyclosin biosynthesis
+2238,PWY-7237,"myo-, chiro- and scillo-inositol degradation"
+2239,PWY-7238,sucrose biosynthesis II
+2240,PWY-723,alkylnitronates degradation
+2241,PWY-7241,myo-inositol degradation II
+2242,PWY-7242,D-fructuronate degradation
+2243,PWY-7245,superpathway NAD/NADP - NADH/NADPH interconversion (yeast)
+2244,PWY-7246,pectin degradation II
+2245,PWY-7247,_-D-glucuronide and D-glucuronate degradation
+2246,PWY-7248,pectin degradation III
+2247,PWY-724,"superpathway of L-lysine, L-threonine and L-methionine biosynthesis II"
+2248,PWY-7250,[2Fe-2S] iron-sulfur cluster biosynthesis
+2249,PWY-7251,pentacyclic triterpene biosynthesis
+2250,PWY-7252,luteolinidin 5-O-glucoside biosynthesis
+2251,PWY-7253,apigeninidin 5-O-glucoside biosynthesis
+2252,PWY-7254,TCA cycle VII (acetate-producers)
+2253,PWY-7255,ergothioneine biosynthesis I (bacteria)
+2254,PWY-7256,cyanidin diglucoside biosynthesis (acyl-glucose dependent)
+2255,PWY-7259,pelargonidin diglucoside biosynthesis (acyl-glucose dependent)
+2256,PWY-7260,delphinidin diglucoside biosynthesis (acyl-glucose dependent)
+2257,PWY-7261,anthocyanidin 3-malylglucoside biosynthesis (acyl-glucose dependent)
+2258,PWY-7262,rose anthocyanin biosynthesis II (via cyanidin 3-O-_-D-glucoside)
+2259,PWY-7265,lampranthin biosynthesis
+2260,PWY-7267,anthocyanin biosynthesis (pelargonidin 3-O-glucoside)
+2261,PWY-7268,NAD/NADP-NADH/NADPH cytosolic interconversion (yeast)
+2262,PWY-7269,NAD/NADP-NADH/NADPH mitochondrial interconversion (yeast)
+2263,PWY-7270,L-methionine salvage cycle II (plants)
+2264,PWY-7274,D-cycloserine biosynthesis
+2265,PWY-7275,L-homophenylalanine biosynthesis
+2266,PWY-7277,sphingolipid biosynthesis (mammals)
+2267,PWY-7279,aerobic respiration II (cytochrome c) (yeast)
+2268,PWY-7280,ternatin C3 biosynthesis
+2269,PWY-7282,4-amino-2-methyl-5-phosphomethylpyrimidine biosynthesis (yeast)
+2270,PWY-7283,wybutosine biosynthesis
+2271,PWY-7285,methylwyosine biosynthesis
+2272,PWY-7286,7-(3-amino-3-carboxypropyl)-wyosine biosynthesis
+2273,PWY-7287,novobiocin biosynthesis
+2274,PWY-7288,"fatty acid _-oxidation (peroxisome, yeast)"
+2275,PWY-7289,L-cysteine biosynthesis V
+2276,PWY-7290,Escherichia coli serotype O86 O-antigen biosynthesis
+2277,PWY-7291,"oleate _-oxidation (isomerase-dependent, yeast)"
+2278,PWY-7292,"oleate _-oxidation (thioesterase-dependent, yeast)"
+2279,PWY-7294,xylose degradation IV
+2280,PWY-7295,L-arabinose degradation IV
+2281,PWY-7297,octopamine biosynthesis
+2282,PWY-7298,nevadensin biosynthesis
+2283,PWY-7299,progesterone biosynthesis
+2284,PWY-7300,ecdysone and 20-hydroxyecdysone biosynthesis
+2285,PWY-7301,dTDP-_-L-noviose biosynthesis
+2286,PWY-7303,3-dimethylallyl-4-hydroxybenzoate biosynthesis
+2287,PWY-7304,"3-amino-4,7-dihydroxy-coumarin biosynthesis"
+2288,PWY-7305,superpathway of steroid hormone biosynthesis
+2289,PWY-7306,estradiol biosynthesis II
+2290,PWY-7307,"oleate _-oxidation (reductase-dependent, yeast)"
+2291,PWY-7308,acrylonitrile degradation I
+2292,PWY-7309,acrylonitrile degradation II
+2293,PWY-7310,D-glucosaminate degradation
+2294,PWY-7312,dTDP-D-_-fucofuranose biosynthesis
+2295,PWY-7315,dTDP-N-acetylthomosamine biosynthesis
+2296,PWY-7316,dTDP-N-acetylviosamine biosynthesis
+2297,PWY-7317,superpathway of dTDP-glucose-derived O-antigen building blocks biosynthesis
+2298,PWY-7318,"dTDP-3-acetamido-3,6-dideoxy-&alpha;-D-glucose biosynthesis"
+2299,PWY-7321,ecdysteroid metabolism (arthropods)
+2300,PWY-7323,superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis
+2301,PWY-7325,salvigenin biosynthesis
+2302,PWY-7328,superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis
+2303,PWY-7330,UDP-N-acetyl-_-L-fucosamine biosynthesis
+2304,PWY-7331,UDP-N-acetyl-_-L-quinovosamine biosynthesis
+2305,PWY-7332,superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis
+2306,PWY-7333,UDP-N-acetyl-&alpha;-D-fucosamine biosynthesis
+2307,PWY-7334,UDP-N-acetyl-&alpha;-D-quinovosamine biosynthesis
+2308,PWY-7335,UDP-N-acetyl-&alpha;-D-mannosaminouronate biosynthesis
+2309,PWY-7336,UDP-N-acetyl-&alpha;-D-galactosaminuronate biosynthesis
+2310,PWY-7337,10-cis-heptadecenoyl-CoA degradation (yeast)
+2311,PWY-7338,"10-trans-heptadecenoyl-CoA degradation (reductase-dependent, yeast)"
+2312,PWY-7339,"10-trans-heptadecenoyl-CoA degradation (MFE-dependent, yeast)"
+2313,PWY-7340,"9-cis, 11-trans-octadecadienoyl-CoA degradation (isomerase-dependent, yeast)"
+2314,PWY-7341,superpathway of hyoscyamine and scopolamine biosynthesis
+2315,PWY-7342,superpathway of nicotine biosynthesis
+2316,PWY-7343,UDP-glucose biosynthesis
+2317,PWY-7344,UDP-D-galactose biosynthesis
+2318,PWY-7345,superpathway of anaerobic sucrose degradation
+2319,PWY-7346,UDP-&alpha;-D-glucuronate biosynthesis (from UDP-glucose)
+2320,PWY-7347,sucrose biosynthesis III
+2321,PWY-7351,pyruvate fermentation to opines
+2322,PWY-7352,daunorubicin biosynthesis
+2323,PWY-7354,aclacinomycin biosynthesis
+2324,PWY-7355,doxorubicin biosynthesis
+2325,PWY-7356,thiamin salvage IV (yeast)
+2326,PWY-7357,thiamin formation from pyrithiamine and oxythiamine (yeast)
+2327,PWY-735,jasmonic acid biosynthesis
+2328,PWY-7363,papaverine biosynthesis
+2329,PWY-7366,phosphatidylglycerol degradation
+2330,PWY-7367,phosphatidylcholine resynthesis via glycerophosphocholine
+2331,PWY-7369,thiamin triphosphate metabolism
+2332,PWY-7371,"1,4-dihydroxy-6-naphthoate biosynthesis II"
+2333,PWY-7372,demethylmenaquinol-6 biosynthesis II
+2334,PWY-7373,superpathway of demethylmenaquinol-6 biosynthesis II
+2335,PWY-7374,"1,4-dihydroxy-6-naphthoate biosynthesis I"
+2336,PWY-7375,mRNA capping I
+2337,PWY-7376,"cob(II)yrinate a,c-diamide biosynthesis II (late cobalt incorporation)"
+2338,PWY-7377,"cob(II)yrinate a,c-diamide biosynthesis I (early cobalt insertion)"
+2339,PWY-7378,aminopropanol phosphate biosynthesis II
+2340,PWY-7379,mRNA capping II
+2341,PWY-7380,biotin biosynthesis from 8-amino-7-oxononanoate II
+2342,PWY-7382,"lipoate biosynthesis and incorporation (pyruvate dehydrogenase and oxoglutarate dehydrogenase, yeast)"
+2343,PWY-7383,"anaerobic energy metabolism (invertebrates, cytosol)"
+2344,PWY-7384,"anaerobic energy metabolism (invertebrates, mitochondrial)"
+2345,PWY-7385,"1,3-propanediol biosynthesis (engineered)"
+2346,PWY-7387,hypotaurine degradation
+2347,PWY-7388,"octanoyl-[acyl-carrier protein] biosynthesis (mitochondria, yeast)"
+2348,PWY-7389,superpathway of anaerobic energy metabolism (invertebrates)
+2349,PWY-7391,isoprene biosynthesis II (engineered)
+2350,PWY-7392,taxadiene biosynthesis (engineered)
+2351,PWY-7393,_-carotene biosynthesis (engineered)
+2352,PWY-7394,urate degradation to allantoin II
+2353,PWY-7395,D-galactosamine and N-acetyl-D-galactosamine degradation
+2354,PWY-7396,butanol and isobutanol biosynthesis (engineered)
+2355,PWY-7397,naringenin biosynthesis (engineered)
+2356,PWY-7398,coumarins biosynthesis (engineered)
+2357,PWY-7399,methylphosphonate degradation II
+2358,PWY-7400,L-arginine biosynthesis IV (archaebacteria)
+2359,PWY-7401,crotonate fermentation (to acetate and cyclohexane carboxylate)
+2360,PWY-7402,benzoate fermentation (to acetate and cyclohexane carboxylate)
+2361,PWY-7403,tetramethylpyrazine degradation
+2362,PWY-7404,ceramide phosphoethanolamine biosynthesis
+2363,PWY-7405,aurachin RE biosynthesis
+2364,PWY-7407,"aurachin A, B, C and D biosynthesis"
+2365,PWY-7409,"phospholipid remodeling (phosphatidylethanolamine, yeast)"
+2366,PWY-7410,ipsdienol biosynthesis
+2367,PWY-7411,superpathway of phosphatidate biosynthesis (yeast)
+2368,PWY-7412,mycinamicin biosynthesis
+2369,PWY-7413,dTDP-6-deoxy-&alpha;-D-allose biosynthesis
+2370,PWY-7414,dTDP-&alpha;-D-mycaminose biosynthesis
+2371,PWY-7415,tylosin biosynthesis
+2372,PWY-7416,"phospholipid remodeling (phosphatidylcholine, yeast)"
+2373,PWY-7417,"phospholipid remodeling (phosphatidate, yeast)"
+2374,PWY-7419,FR-900098 and FR-33289 antibiotics biosynthesis
+2375,PWY-741,p-cymene degradation to p-cumate
+2376,PWY-7420,monoacylglycerol metabolism (yeast)
+2377,PWY-7421,"narbomycin, pikromycin and novapikromycin biosynthesis"
+2378,PWY-7422,"methymycin, neomethymycin and novamethymycin biosynthesis"
+2379,PWY-7423,bombykol biosynthesis
+2380,PWY-7424,sterol:steryl ester interconversion (yeast)
+2381,PWY-7425,2-chloroacrylate degradation I
+2382,PWY-7426,mannosyl-glycoprotein N-acetylglucosaminyltransferases
+2383,PWY-7428,2-chloroacrylate degradation II
+2384,PWY-7429,arsenite oxidation II (respiratory)
+2385,PWY-7430,indole degradation to anthranil and anthranilate
+2386,PWY-7431,aromatic biogenic amine degradation (bacteria)
+2387,PWY-7432,"L-phenylalanine biosynthesis III (cytosolic, plants)"
+2388,PWY-7433,mucin core 1 and core 2 O-glycosylation
+2389,PWY-7434,terminal O-glycans residues modification
+2390,PWY-7435,mucin core 3 and core 4 O-glycosylation
+2391,PWY-7436,vitamin E biosynthesis (tocotrienols)
+2392,PWY-7437,protein O-[N-acetyl]-glucosylation
+2393,PWY-7438,superpathway of dTDP-glucose-derived antibiotic building blocks biosynthesis
+2394,PWY-7439,dTDP-_-L-evernitrose biosynthesis
+2395,PWY-743,thiocyanate degradation II
+2396,PWY-7440,dTDP-_-L-4-epi-vancosamine biosynthesis
+2397,PWY-7441,polymyxin A biosynthesis
+2398,PWY-7442,drosopterin and aurodrosopterin biosynthesis
+2399,PWY-7443,(4S)-carvone biosynthesis
+2400,PWY-7444,luteolin triglucuronide biosynthesis
+2401,PWY-7445,luteolin triglucuronide degradation
+2402,PWY-7446,sulfoglycolysis
+2403,PWY-7447,2-aminoethylphosphonate degradation III
+2404,PWY-7448,galloylated catechin biosynthesis
+2405,PWY-7449,acylated cyanidin galactoside biosynthesis
+2406,PWY-7450,anthocyanidin modification (Arabidopsis)
+2407,PWY-7452,cyanidin dimalonylglucoside biosynthesis
+2408,PWY-7455,allopregnanolone biosynthesis
+2409,PWY-7456,mannan degradation
+2410,PWY-7457,sulfite oxidation V (SoeABC)
+2411,PWY-7458,violdelphin biosynthesis
+2412,PWY-7459,kojibiose degradation
+2413,PWY-7460,2-O-acetyl-3-O-trans-coutarate biosynthesis
+2414,PWY-7461,hydroxycinnamate sugar acid ester biosynthesis
+2415,PWY-7462,"3,3'-dithiodipropanoate degradation"
+2416,PWY-7463,N-methylanthraniloyl-_-D-glucopyranose biosynthesis
+2417,PWY-7464,"cyanidin 3,7-diglucoside polyacylation biosynthesis"
+2418,PWY-7465,"3,3'-thiodipropanoate degradation"
+2419,PWY-7466,"acetone degradation III (to propane-1,2-diol)"
+2420,PWY-7467,bactoprenyl-diphospho-acetamido-4-amino-6-deoxygalactopyranose biosynthesis
+2421,PWY-7468,benzoyl-_-D-glucopyranose biosynthesis
+2422,PWY-7469,gentisate degradation II
+2423,PWY-7470,phosphatidylcholine biosynthesis VII
+2424,PWY-7471,D-carnitine degradation I
+2425,PWY-7472,D-carnitine degradation II
+2426,PWY-7473,avenacin A-1 biosynthesis
+2427,PWY-7474,avenacin A-2 biosynthesis
+2428,PWY-7475,des-methyl avenacin A-1 biosynthesis
+2429,PWY-7476,superpathway avenacin A biosynthesis
+2430,PWY-7477,momilactone A biosynthesis
+2431,PWY-7478,oryzalexin D and E biosynthesis
+2432,PWY-7480,"2,3-dihydroxybenzoate degradation"
+2433,PWY-7481,oryzalide A biosynthesis
+2434,PWY-7482,cyclooctatin biosynthesis
+2435,PWY-7483,elloramycin biosynthesis
+2436,PWY-7484,"phytocassanes biosynthesis, shared reactions"
+2437,PWY-7485,tetracenomycin C biosynthesis
+2438,PWY-7487,(+)-secoisolariciresinol diglucoside biosynthesis
+2439,PWY-7489,"oryzalexin A, B, and C biosynthesis"
+2440,PWY-7490,patulin biosynthesis
+2441,PWY-7491,podophyllotoxin glucosides metabolism
+2442,PWY-7492,paspaline biosynthesis
+2443,PWY-7493,paxilline and diprenylpaxilline biosynthesis
+2444,PWY-7494,choline degradation IV
+2445,PWY-7495,gossypetin metabolism
+2446,PWY-7496,linuron degradation
+2447,PWY-7497,3_-hydroxysesquiterpene lactone biosynthesis
+2448,PWY-7498,phenylpropanoids methylation (ice plant)
+2449,PWY-7501,phosphatidylserine biosynthesis I
+2450,PWY-7506,phosphatidylserine biosynthesis II
+2451,PWY-7507,chelerythrine biosynthesis
+2452,PWY-7509,cardiolipin and phosphatidylethanolamine biosynthesis (Xanthomonas)
+2453,PWY-7510,rhizocticin A and B biosynthesis
+2454,PWY-7511,protein ubiquitylation
+2455,PWY-7512,"3,5,6-trichloro-2-pyridinol degradation"
+2456,PWY-7513,flaviolin dimer and mompain biosynthesis
+2457,PWY-7514,L-tyrosine degradation IV (to 4-methylphenol)
+2458,PWY-7515,trans-3-hydroxy-L-proline degradation
+2459,PWY-7516,L-lyxonate degradation
+2460,PWY-7517,brassicicene C biosynthesis
+2461,PWY-7518,atromentin biosynthesis
+2462,PWY-7520,terrequinone A biosynthesis
+2463,PWY-7521,3-(4-sulfophenyl)butanoate degradation
+2464,PWY-7522,(R)-canadine biosynthesis
+2465,PWY-7523,L-arginine degradation XII
+2466,PWY-7524,mevalonate pathway III (archaea)
+2467,PWY-7525,fumitremorgin C biosynthesis
+2468,PWY-7526,fumitremorgin A biosynthesis
+2469,PWY-7527,L-methionine salvage cycle III
+2470,PWY-7528,L-methionine salvage cycle I (bacteria and plants)
+2471,PWY-7529,CMP-N-acetyl-7-O-acetylneuraminate biosynthesis
+2472,PWY-7530,_-D-galactosaminyl-(1&rarr;3)-N-acetyl-&alpha;-D-galactosamine biosynthesis
+2473,PWY-7531,mannojirimycin biosynthesis
+2474,PWY-7532,acetylaszonalenin biosynthesis
+2475,PWY-7533,gliotoxin biosynthesis
+2476,PWY-7534,gliotoxin inactivation
+2477,PWY-7535,lovastatin biosynthesis
+2478,PWY-7536,2-amino-3-hydroxycyclopent-2-enone biosynthesis
+2479,PWY-7537,superpathway of fumitremorgin biosynthesis
+2480,PWY-7539,6-hydroxymethyl-dihydropterin diphosphate biosynthesis III (Chlamydia)
+2481,PWY-7540,aflatrem biosynthesis
+2482,PWY-7541,"1,2-propanediol biosynthesis from lactate (engineered)"
+2483,PWY-7542,fumiquinazoline D biosynthesis
+2484,PWY-7543,5-N-acetylardeemin biosynthesis
+2485,PWY-7544,pyruvate to cytochrome bo oxidase electron transfer
+2486,PWY-7545,pyruvate to cytochrome bd terminal oxidase electron transfer
+2487,PWY-7546,diphthamide biosynthesis (eukaryotes)
+2488,PWY-7547,prodigiosin biosynthesis
+2489,PWY-7548,methylthiolincosamide biosynthesis
+2490,PWY-7549,asperlicin E biosynthesis
+2491,PWY-7550,ergothioneine biosynthesis II (fungi)
+2492,PWY-7552,heme biosynthesis III (from siroheme)
+2493,PWY-7554,heme d1 biosynthesis
+2494,PWY-7555,&alpha;-cyclopiazonate biosynthesis
+2495,PWY-7556,(-)-microperfuranone biosynthesis
+2496,PWY-7557,dehydrodiconiferyl alcohol degradation
+2497,PWY-7558,&alpha;-cyclopiazonate detoxification
+2498,PWY-7559,glutathione degradation (DUG pathway - yeast)
+2499,PWY-7560,methylerythritol phosphate pathway II
+2500,PWY-7561,tenellin biosynthesis
+2501,PWY-7562,"3,6-anhydro-&alpha;-L-galactopyranose degradation"
+2502,PWY-7563,bassianin and desmethylbassianin biosynthesis
+2503,PWY-7564,bacimethrin and bacimethrin pyrophosphate biosynthesis
+2504,PWY-7565,aspyridone A biosynthesis
+2505,PWY-7566,L-gulonate degradation
+2506,PWY-7568,L-galactose degradation
+2507,PWY-7569,arginomycin biosynthesis
+2508,PWY-7570,blasticidin S biosynthesis
+2509,PWY-7571,ferrichrome A biosynthesis
+2510,PWY-7572,lolitrem B biosynthesis
+2511,PWY-7573,GDP-mycosamine biosynthesis
+2512,PWY-7574,propanoyl-CoA degradation II
+2513,PWY-7575,superpathway of candicidin biosynthesis
+2514,PWY-7576,nitrogen fixation II (flavodoxin)
+2515,PWY-7577,ferrichrome biosynthesis
+2516,PWY-7578,phycoviolobilin biosynthesis
+2517,PWY-7579,phycourobilin biosynthesis
+2518,PWY-7580,phycoerythrobilin biosynthesis II
+2519,PWY-7581,N-acetylneuraminate and N-acetylmannosamine degradation II
+2520,PWY-7582,mercaptosuccinate degradation
+2521,PWY-7583,arachidonate biosynthesis II (bacteria)
+2522,PWY-7585,docosahexaenoate biosynthesis II (bacteria)
+2523,PWY-7586,"_-1,4-D-mannosyl-N-acetyl-D-glucosamine degradation"
+2524,PWY-7587,oleate biosynthesis III (cyanobacteria)
+2525,PWY-7588,ursodeoxycholate biosynthesis (bacteria)
+2526,PWY-7589,palmitoleate biosynthesis III (cyanobacteria)
+2527,PWY-7590,"(7Z,10Z,13Z)-hexadecatrienoate biosynthesis"
+2528,PWY-7591,okenone biosynthesis
+2529,PWY-7592,arachidonate biosynthesis III (metazoa)
+2530,PWY-7593,linoleate biosynthesis III (cyanobacteria)
+2531,PWY-7594,&gamma;-linolenate biosynthesis III (cyanobacteria)
+2532,PWY-7595,stearidonate biosynthesis (cyanobacteria)
+2533,PWY-7596,superpathway of stearidonate biosynthesis (cyanobacteria)
+2534,PWY-7598,&alpha;-linolenate biosynthesis II (cyanobacteria)
+2535,PWY-7599,anditomin biosynthesis
+2536,PWY-7600,peramine biosynthesis
+2537,PWY-7601,arachidonate biosynthesis IV (8-detaturase)
+2538,PWY-7602,icosapentaenoate biosynthesis V (&Delta;8 desaturase)
+2539,PWY-7603,stephacidin A biosynthesis
+2540,PWY-7604,notoamide C and D biosynthesis
+2541,PWY-7605,roquefortine C biosynthesis
+2542,PWY-7606,docosahexaenoate biosynthesis III (mammals)
+2543,PWY-7607,meleagrin biosynthesis
+2544,PWY-7608,neoxaline biosynthesis
+2545,PWY-7609,"superpathway of roquefortine, meleagrin and neoxaline biosynthesis"
+2546,PWY-7610,GDP-6-deoxy-D-altro-heptose biosynthesis
+2547,PWY-7612,chaetoglobosin A biosynthesis
+2548,PWY-7613,GDP-6-deoxy-D-manno-heptose biosynthesis
+2549,PWY-7614,methiin metabolism
+2550,PWY-7615,"pterocarpan phytoalexins modification (maackiain, medicarpin, pisatin, phaseollin)"
+2551,PWY-7616,methanol oxidation to carbon dioxide
+2552,PWY-7618,ricinoleate biosynthesis
+2553,PWY-7619,juniperonate biosynthesis
+2554,PWY-761,rhizobactin 1021 biosynthesis
+2555,PWY-7620,naphthalene degradation (anaerobic)
+2556,PWY-7621,autoinducer CAI-1 biosynthesis
+2557,PWY-7622,UDP-galactofuranose biosynthesis
+2558,PWY-7623,astaxanthin dirhamnoside biosynthesis
+2559,PWY-7624,nystatin biosynthesis
+2560,PWY-7625,phosphatidylinositol biosynthesis II (eukaryotes)
+2561,PWY-7626,bacilysin biosynthesis
+2562,PWY-7627,"2,4,6-trinitrophenol and 2,4-dinitrophenol degradation"
+2563,PWY-7628,"2,4-dinitroanisole degradation"
+2564,PWY-7629,yatein biosynthesis
+2565,PWY-762,phospholipid desaturation
+2566,PWY-7630,pluviatolide biosynthesis
+2567,PWY-7631,arctigenin and isoarctigenin biosynthesis
+2568,PWY-7632,hinokiresinol biosynthesis
+2569,PWY-7633,calycosin 7-O-glucoside biosynthesis
+2570,PWY-7634,vernolate biosynthesis II
+2571,PWY-7635,kievitone detoxification
+2572,PWY-7636,astaxanthin biosynthesis (flowering plants)
+2573,PWY-7637,"2,2'-dihydroxyketocarotenoids biosynthesis"
+2574,PWY-7638,echinenone and zeaxanthin biosynthesis (Synechocystis)
+2575,PWY-7639,bis(guanylyl molybdenum cofactor) biosynthesis
+2576,PWY-7640,neophaseic acid biosynthesis
+2577,PWY-7641,5-hexynoate biosynthesis
+2578,PWY-7642,7'-hydroxyabscisate biosynthesis
+2579,PWY-7643,coniferyl alcohol 9-methyl ester biosynthesis
+2580,PWY-7644,heparin degradation
+2581,PWY-7645,hyaluronan degradation
+2582,PWY-7646,dermatan sulfate degradation I (bacterial)
+2583,PWY-7647,ulvan degradation
+2584,PWY-7648,4-methyl-proline biosynthesis
+2585,PWY-7649,3-hydroxy-L-homotyrosine biosynthesis
+2586,PWY-7650,echinocandin B biosynthesis
+2587,PWY-7651,heparan sulfate degradation
+2588,PWY-7652,echinocandin B degradation
+2589,PWY-7653,griseofulvin biosynthesis
+2590,PWY-7654,"(8E,10E)-dodeca-8,10-dienol biosynthesis"
+2591,PWY-7655,dechlorogriseofulvin biosynthesis
+2592,PWY-7656,Spodoptera littoralis pheromone biosynthesis
+2593,PWY-7657,dTDP-_-L-digitoxose biosynthesis
+2594,PWY-7658,protein N-glycosylation (Methanococcus voltae)
+2595,PWY-7659,viridicatumtoxin biosynthesis
+2596,PWY-7660,tryptoquialanine biosynthesis
+2597,PWY-7661,protein N-glycosylation (Haloferax volcanii)
+2598,PWY-7662,glycogen degradation III (via anhydrofructose)
+2599,PWY-7663,gondoate biosynthesis (anaerobic)
+2600,PWY-7664,oleate biosynthesis IV (anaerobic)
+2601,PWY-7665,aureobasidin A biosynthesis
+2602,PWY-7666,galactolipid biosynthesis II
+2603,PWY-7667,apicidin biosynthesis
+2604,PWY-7668,apicidin F biosynthesis
+2605,PWY-7669,equisetin biosynthesis
+2606,PWY-7670,fusaridione A biosynthesis
+2607,PWY-7671,saframycin A biosynthesis
+2608,PWY-7672,fusaric acid biosynthesis
+2609,PWY-7673,fusarin C biosynthesis
+2610,PWY-7674,"CMP-8-amino-3,8-dideoxy-D-manno-octulosonate biosynthesis"
+2611,PWY-7675,Kdo transfer to lipid IVA II
+2612,PWY-7676,Kdo8N transfer to lipid IVA
+2613,PWY-7677,rosamicin biosynthesis
+2614,PWY-782,glycolipid desaturation
+2615,PWY-801,L-homocysteine and L-cysteine interconversion
+2616,PWY-804,glycolate degradation II
+2617,PWY-81,toluene degradation to benzoyl-CoA (anaerobic)
+2618,PWY-821,superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)
+2619,PWY-822,fructan biosynthesis
+2620,PWY-82,UDP-L-arabinose biosynthesis II (from L-arabinose)
+2621,PWY-83,monolignol glucosides biosynthesis
+2622,PWY-841,superpathway of purine nucleotides de novo biosynthesis I
+2623,PWY-842,starch degradation I
+2624,PWY-84,resveratrol biosynthesis
+2625,PWY-861,dhurrin biosynthesis
+2626,PWY-862,fructan degradation
+2627,PWY-881,trehalose biosynthesis II
+2628,PWY-882,L-ascorbate biosynthesis I (L-galactose pathway)
+2629,PWY8J2-1,bacillithiol biosynthesis
+2630,PWY8J2-20,pulcherrimin biosynthesis
+2631,PWY8J2-22,kanosamine biosynthesis II
+2632,PWY-922,mevalonate pathway I
+2633,PWY-981,salicylate biosynthesis II
+2634,PWYDQC-4,indole-3-acetate biosynthesis I
+2635,PWYG-321,mycolate biosynthesis
+2636,PWYQT-4427,sulfolipid biosynthesis
+2637,PWYQT-4429,CO2 fixation into oxaloacetate (anaplerotic)
+2638,PWYQT-4450,"aliphatic glucosinolate biosynthesis, side chain elongation cycle"
+2639,PWYQT-4471,glucosinolate biosynthesis from dihomomethionine
+2640,PWYQT-4472,glucosinolate biosynthesis from trihomomethionine
+2641,PWYQT-4473,glucosinolate biosynthesis from tetrahomomethionine
+2642,PWYQT-4474,glucosinolate biosynthesis from pentahomomethionine
+2643,PWYQT-4475,glucosinolate biosynthesis from hexahomomethionine
+2644,PWYQT-4476,indole glucosinolate breakdown (insect chewing induced)
+2645,PWYQT-4477,indole glucosinolate breakdown (active in intact plant cell)
+2646,PYRIDNUCSAL-PWY,NAD salvage pathway I
+2647,PYRIDNUCSYN-PWY,NAD biosynthesis I (from aspartate)
+2648,PYRIDOXSYN-PWY,pyridoxal 5'-phosphate biosynthesis I
+2649,PYRUVDEHYD-PWY,pyruvate decarboxylation to acetyl CoA
+2650,QUINATEDEG-PWY,quinate degradation I
+2651,REDCITCYC,TCA cycle VIII (helicobacter)
+2652,RHAMCAT-PWY,L-rhamnose degradation I
+2653,RIBITOLUTIL-PWY,ribitol degradation
+2654,RIBOKIN-PWY,ribose degradation
+2655,RIBOSYN2-PWY,flavin biosynthesis I (bacteria and plants)
+2656,RUMP-PWY,formaldehyde oxidation I
+2657,SALVADEHYPOX-PWY,adenosine nucleotides degradation II
+2658,SALVPURINE2-PWY,xanthine and xanthosine salvage
+2659,SAM-PWY,S-adenosyl-L-methionine biosynthesis
+2660,SERDEG-PWY,L-serine degradation
+2661,SER-GLYSYN-PWY,superpathway of L-serine and glycine biosynthesis I
+2662,SERSYN-PWY,L-serine biosynthesis
+2663,SHIKIMATEDEG-PWY,shikimate degradation I
+2664,SO4ASSIM-PWY,sulfate reduction I (assimilatory)
+2665,SOPHOROSYLOXYDOCOSANOATE-DEG-PWY,sophorosyloxydocosanoate deacetylation
+2666,SOPHOROSYLOXYDOCOSANOATE-SYN-PWY,sophorolipid biosynthesis
+2667,SORBDEG-PWY,D-sorbitol degradation II
+2668,SPHINGOLIPID-SYN-PWY,sphingolipid biosynthesis (yeast)
+2669,SUCROSEUTIL2-PWY,sucrose degradation VII (sucrose 3-dehydrogenase)
+2670,SUCSYN-PWY,sucrose biosynthesis I (from photosynthesis)
+2671,SUCUTIL-PWY,sucrose degradation I (sucrose phosphotransferase)
+2672,SULFATE-CYS-PWY,superpathway of sulfate assimilation and cysteine biosynthesis
+2673,SULFMETII-PWY,sulfate reduction II (assimilatory)
+2674,SULFUROX-PWY,sulfur oxidation I (aerobic)
+2675,TAURINEDEG-PWY,taurine degradation III
+2676,TCA-GLYOX-BYPASS,superpathway of glyoxylate bypass and TCA
+2677,TCA,TCA cycle I (prokaryotic)
+2678,TEICHOICACID-PWY,teichoic acid (poly-glycerol) biosynthesis
+2679,THIOREDOX-PWY,thioredoxin pathway
+2680,THIOSULFOX-PWY,thiosulfate oxidation I (to tetrathionate)
+2681,THISYNARA-PWY,superpathway of thiamin diphosphate biosynthesis III (eukaryotes)
+2682,THISYN-PWY,superpathway of thiamin diphosphate biosynthesis I
+2683,THRDLCTCAT-PWY,L-threonine degradation III (to methylglyoxal)
+2684,THREOCAT-PWY,superpathway of L-threonine metabolism
+2685,THREONINE-DEG2-PWY,L-threonine degradation II
+2686,THRESYN-PWY,superpathway of L-threonine biosynthesis
+2687,TOLSULFDEG-PWY,4-toluenesulfonate degradation I
+2688,TOLUENE-DEG-2-OH-PWY,toluene degradation to 2-oxopent-4-enoate I (via o-cresol)
+2689,TOLUENE-DEG-3-OH-PWY,toluene degradation to 2-oxopent-4-enoate (via 4-methylcatechol)
+2690,TOLUENE-DEG-4-OH-PWY,toluene degradation to protocatechuate (via p-cresol)
+2691,TOLUENE-DEG-CATECHOL-PWY,toluene degradation to benzoate
+2692,TOLUENE-DEG-DIOL-PWY,toluene degradation to 2-oxopent-4-enoate (via toluene-cis-diol)
+2693,TREDEGLOW-PWY,trehalose degradation I (low osmolarity)
+2694,TREHALOSESYN-PWY,trehalose biosynthesis III
+2695,TRESYN-PWY,trehalose biosynthesis I
+2696,TRIGLSYN-PWY,diacylglycerol and triacylglycerol biosynthesis
+2697,TRNA-CHARGING-PWY,tRNA charging
+2698,TRPCAT-PWY,L-tryptophan degradation I (via anthranilate)
+2699,TRPIAACAT-PWY,L-tryptophan degradation VII (via indole-3-pyruvate)
+2700,TRPKYNCAT-PWY,L-tryptophan degradation IV (via indole-3-lactate)
+2701,TRPSYN-PWY,L-tryptophan biosynthesis
+2702,TRYPANOSYN-PWY,trypanothione biosynthesis
+2703,TRYPDEG-PWY,L-tryptophan degradation II (via pyruvate)
+2704,TRYPTOPHAN-DEGRADATION-1,L-tryptophan degradation III (eukaryotic)
+2705,TYRFUMCAT-PWY,L-tyrosine degradation I
+2706,TYRSYN,L-tyrosine biosynthesis I
+2707,UBISYN-PWY,superpathway of ubiquinol-8 biosynthesis (prokaryotic)
+2708,UDPNACETYLGALSYN-PWY,UDP-N-acetyl-D-glucosamine biosynthesis II
+2709,UDPNAGSYN-PWY,UDP-N-acetyl-D-glucosamine biosynthesis I
+2710,URDEGR-PWY,superpathway of allantoin degradation in plants
+2711,URSIN-PWY,Ureide Biosynthesis
+2712,VALDEG-PWY,L-valine degradation I
+2713,VALSYN-PWY,L-valine biosynthesis
+2714,XYLCAT-PWY,xylose degradation I
+2715,HEME-BIOSYNTHESIS-II-1,heme b biosynthesis V (aerobic)
+2716,METSYN-PWY,L-methionine biosynthesis I
+2717,PWY-7761,NAD salvage pathway II (PNC IV cycle)
+2718,PWY-7783,plasmalogen degradation
+2719,PWY-7784,reductive acetyl coenzyme A pathway II (autotrophic methanogens)
+2720,PWY-7787,L-threitol degradation
+2721,PWY-7790,UMP biosynthesis II
+2722,PWY-7791,UMP biosynthesis III
+2723,PWY-7805,(aminomethyl)phosphonate degradation
+2724,PWY-7807,glyphosate degradation III
+2725,PWY-7820,Teichuronic Acid Biosynthesis (B. subtilis 168)
+2726,PWY-7851,coenzyme A biosynthesis II (eukaryotic)
+2727,PWY-7854,crotonyl-CoA/ethylmalonyl-CoA/hydroxybutyryl-CoA cycle (engineered)
+2728,PWY-7855,ectoine degradation
+2729,PWY-7858,(5Z)-dodecenoate biosynthesis II
+2730,PWY-7873,D-erythronate degradation II
+2731,PWY-7874,L-threonate degradation
+2732,PWY-7883,peptidoglycan recycling II
+2733,PWY-7900,glycogen biosynthesis III (from α-maltose 1-phosphate)
+2734,PWY-7902,glucosylglycerol biosynthesis
+2735,PWY-7913,firefly bioluminescence
+2736,PWY-7942,5-oxo-L-proline metabolism
+2737,PWY-7947,flexixanthin biosynthesis
+2738,PWY-7953,UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)
+2739,PWY-7977,L-methionine biosynthesis IV
+2740,PWY-7992,superpathway of menaquinol-8 biosynthesis III
+2741,PWY-8004,Entner-Doudoroff pathway I
+2742,PWY-8011,L-serine biosynthesis II
+2743,PWY-8020,D-xylose degradation V
+2744,PWY-8055,palmitoyl ethanolamide biosynthesis
+2745,PWY-8073,lipid IV_A biosynthesis (P. putida)
+2746,PWY-8085,picolinate degradation
+2747,PWY-8131,5'-deoxyadenosine degradation II
+2748,PWY-8152,androstenedione degradation II (anaerobic)
+2749,PWY-8178,pentose phosphate pathway (non-oxidative branch) II
+2750,PWY-8187,L-arginine degradation XIII (reductive Stickland reaction)
+2751,PWY-8190,L-glutamate degradation XI (reductive Stickland reaction)
+2752,PWY-I9,L-cysteine biosynthesis VI (reverse transsulfuration)
+2753,PWY1ZNC-1,assimilatory sulfate reduction IV
+2754,PWY3O-4107,NAD salvage pathway V (PNC V cycle)

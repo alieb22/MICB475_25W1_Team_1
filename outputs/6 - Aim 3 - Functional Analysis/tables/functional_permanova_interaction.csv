@@ -1,0 +1,2 @@
+term,Df,SumOfSqs,R2,F_stat,p_raw,p_adj,significant
+country:bmi_category,10,0.1089703452564208,0.008683596663373634,0.9460079294152028,0.588,0.588,FALSE

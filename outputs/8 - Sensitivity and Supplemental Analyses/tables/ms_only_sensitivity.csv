@@ -1,0 +1,5 @@
+model,term,n,Df,SumOfSqs,R2,F_stat,p_raw,p_adj,significant
+country only,country,352,3,2.346870947733599,0.03778493892447781,4.555169725092688,0.001,0.001,TRUE
+country + bmi category + interaction,country,352,3,2.346870947733604,0.03778493892447789,4.569962523822829,0.001,0.003,TRUE
+country + bmi category + interaction,bmi_category,352,2,0.4644257108741736,0.007477316610563711,1.3565348123494263,0.027,0.0405,TRUE
+country + bmi category + interaction,country:bmi_category,352,6,1.0984766925335072,0.017685622968499255,1.069508598889692,0.214,0.214,FALSE

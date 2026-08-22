@@ -1,0 +1,19 @@
+stage,country,n
+harmonized metadata,argentina,113
+harmonized metadata,canada,101
+harmonized metadata,colombia,441
+harmonized metadata,scotland,92
+harmonized metadata,spain,38
+harmonized metadata,usa,212
+retained after QIIME2 processing,argentina,110
+retained after QIIME2 processing,canada,101
+retained after QIIME2 processing,colombia,441
+retained after QIIME2 processing,scotland,92
+retained after QIIME2 processing,spain,37
+retained after QIIME2 processing,usa,210
+"retained after rarefaction to 11,500",argentina,90
+"retained after rarefaction to 11,500",canada,60
+"retained after rarefaction to 11,500",colombia,417
+"retained after rarefaction to 11,500",scotland,79
+"retained after rarefaction to 11,500",spain,37
+"retained after rarefaction to 11,500",usa,146

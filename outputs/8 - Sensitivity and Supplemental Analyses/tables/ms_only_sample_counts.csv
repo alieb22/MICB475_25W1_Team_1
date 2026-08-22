@@ -1,0 +1,13 @@
+country,bmi_category,n
+argentina,normal_weight,43
+argentina,obese,16
+argentina,overweight,31
+scotland,normal_weight,30
+scotland,obese,18
+scotland,overweight,31
+spain,normal_weight,14
+spain,obese,5
+spain,overweight,18
+usa,normal_weight,56
+usa,obese,34
+usa,overweight,56
